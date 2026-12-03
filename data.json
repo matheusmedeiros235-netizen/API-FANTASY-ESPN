@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:49:26.302077+00:00",
+  "updatedAt": "2026-12-03T16:59:12.424911+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -86,10 +86,10 @@
       "active": true
     },
     {
-      "id": "mitchell-robinson",
-      "name": "Mitchell Robinson",
-      "team": "BOS",
-      "pos": "C",
+      "id": "luguentz-dort",
+      "name": "Luguentz Dort",
+      "team": "ATL",
+      "pos": "SG",
       "active": true
     },
     {
@@ -104,13 +104,6 @@
       "name": "Peyton Watson",
       "team": "CLE",
       "pos": "SF",
-      "active": true
-    },
-    {
-      "id": "sidy-cissoko",
-      "name": "Sidy Cissoko",
-      "team": "POR",
-      "pos": "SG",
       "active": true
     },
     {
@@ -191,6 +184,13 @@
       "active": false
     },
     {
+      "id": "mitchell-robinson",
+      "name": "Mitchell Robinson",
+      "team": "BOS",
+      "pos": "C",
+      "active": false
+    },
+    {
       "id": "nikola-vucevic",
       "name": "Nikola Vucevic",
       "team": "ORL",
@@ -202,6 +202,13 @@
       "name": "Obi Toppin",
       "team": "IND",
       "pos": "PF",
+      "active": false
+    },
+    {
+      "id": "sidy-cissoko",
+      "name": "Sidy Cissoko",
+      "team": "POR",
+      "pos": "SG",
       "active": false
     },
     {
@@ -322,7 +329,8 @@
     "2026-11-29": 214.75,
     "2026-11-30": 184.75,
     "2026-12-01": 123.5,
-    "2026-12-02": 0.0
+    "2026-12-02": 123.25,
+    "2026-12-03": 0.0
   },
   "table": [
     {
@@ -332,8 +340,8 @@
       "w": 5,
       "l": 1,
       "t": 0,
-      "pf": 7343.5,
-      "pa": 5510.25,
+      "pf": 7625.5,
+      "pa": 5775.75,
       "me": false
     },
     {
@@ -343,8 +351,8 @@
       "w": 5,
       "l": 1,
       "t": 0,
-      "pf": 6669.0,
-      "pa": 6286.5,
+      "pf": 6934.5,
+      "pa": 6568.5,
       "me": false
     },
     {
@@ -354,8 +362,8 @@
       "w": 5,
       "l": 1,
       "t": 0,
-      "pf": 6508.0,
-      "pa": 5957.75,
+      "pf": 6749.0,
+      "pa": 6044.25,
       "me": false
     },
     {
@@ -365,8 +373,8 @@
       "w": 5,
       "l": 1,
       "t": 0,
-      "pf": 6447.75,
-      "pa": 5943.5,
+      "pf": 6626.0,
+      "pa": 6160.25,
       "me": false
     },
     {
@@ -376,8 +384,8 @@
       "w": 4,
       "l": 2,
       "t": 0,
-      "pf": 6711.5,
-      "pa": 5560.75,
+      "pf": 6876.5,
+      "pa": 5715.75,
       "me": false
     },
     {
@@ -387,8 +395,8 @@
       "w": 4,
       "l": 2,
       "t": 0,
-      "pf": 6016.5,
-      "pa": 6064.0,
+      "pf": 6139.75,
+      "pa": 6337.25,
       "me": false
     },
     {
@@ -398,8 +406,8 @@
       "w": 3,
       "l": 3,
       "t": 0,
-      "pf": 6892.25,
-      "pa": 5818.0,
+      "pf": 7165.5,
+      "pa": 5941.25,
       "me": true
     },
     {
@@ -409,8 +417,8 @@
       "w": 3,
       "l": 3,
       "t": 0,
-      "pf": 6450.0,
-      "pa": 6413.25,
+      "pf": 6653.25,
+      "pa": 6574.75,
       "me": false
     },
     {
@@ -420,19 +428,8 @@
       "w": 3,
       "l": 3,
       "t": 0,
-      "pf": 6083.75,
-      "pa": 6293.5,
-      "me": false
-    },
-    {
-      "id": 28,
-      "name": "Gigantes da Colina",
-      "owner": "Alexsander Mendes",
-      "w": 2,
-      "l": 4,
-      "t": 0,
-      "pf": 6117.0,
-      "pa": 6461.5,
+      "pf": 6245.25,
+      "pa": 6496.75,
       "me": false
     },
     {
@@ -442,8 +439,19 @@
       "w": 2,
       "l": 4,
       "t": 0,
-      "pf": 6099.0,
-      "pa": 6567.75,
+      "pf": 6315.75,
+      "pa": 6746.0,
+      "me": false
+    },
+    {
+      "id": 28,
+      "name": "Gigantes da Colina",
+      "owner": "Alexsander Mendes",
+      "w": 2,
+      "l": 4,
+      "t": 0,
+      "pf": 6296.25,
+      "pa": 6625.5,
       "me": false
     },
     {
@@ -453,8 +461,8 @@
       "w": 2,
       "l": 4,
       "t": 0,
-      "pf": 5585.25,
-      "pa": 6399.75,
+      "pf": 5749.25,
+      "pa": 6579.0,
       "me": false
     },
     {
@@ -464,8 +472,8 @@
       "w": 2,
       "l": 4,
       "t": 0,
-      "pf": 5114.0,
-      "pa": 5972.75,
+      "pf": 5360.5,
+      "pa": 6166.0,
       "me": false
     },
     {
@@ -475,8 +483,8 @@
       "w": 1,
       "l": 5,
       "t": 0,
-      "pf": 5883.0,
-      "pa": 6646.0,
+      "pf": 6038.0,
+      "pa": 6811.0,
       "me": false
     },
     {
@@ -486,8 +494,8 @@
       "w": 1,
       "l": 5,
       "t": 0,
-      "pf": 5455.25,
-      "pa": 6043.0,
+      "pf": 5648.5,
+      "pa": 6289.5,
       "me": false
     },
     {
@@ -497,107 +505,107 @@
       "w": 1,
       "l": 5,
       "t": 0,
-      "pf": 4702.25,
-      "pa": 6139.75,
+      "pf": 4788.75,
+      "pa": 6380.75,
       "me": false
     }
   ],
   "freeAgents": [
     {
+      "name": "Allen Graves",
+      "team": "TOR",
+      "pos": "SF",
+      "total": 110.75,
+      "avg": 27.69,
+      "owned": 1.3
+    },
+    {
+      "name": "Kris Murray",
+      "team": "MEM",
+      "pos": "PF",
+      "total": 107.0,
+      "avg": 26.75,
+      "owned": 2.9
+    },
+    {
       "name": "Landry Shamet",
       "team": "NY",
       "pos": "SG",
-      "total": 79.5,
-      "avg": 19.88,
-      "owned": 3.9
+      "total": 89.25,
+      "avg": 22.31,
+      "owned": 3.5
     },
     {
       "name": "Carter Bryant",
       "team": "SA",
       "pos": "SF",
-      "total": 75.0,
-      "avg": 18.75,
-      "owned": 0.8
+      "total": 79.0,
+      "avg": 19.75,
+      "owned": 0.9
     },
     {
-      "name": "Draymond Green",
-      "team": "GS",
-      "pos": "PF",
-      "total": 74.0,
-      "avg": 18.5,
-      "owned": 21.5
-    },
-    {
-      "name": "Al Horford",
-      "team": "GS",
+      "name": "Ryan Kalkbrenner",
+      "team": "CHA",
       "pos": "C",
-      "total": 70.0,
-      "avg": 17.5,
-      "owned": 1.1
-    },
-    {
-      "name": "Jose Alvarado",
-      "team": "NY",
-      "pos": "PG",
-      "total": 67.0,
-      "avg": 16.75,
-      "owned": 1.0
-    },
-    {
-      "name": "Luguentz Dort",
-      "team": "ATL",
-      "pos": "SG",
-      "total": 66.25,
-      "avg": 22.08,
-      "owned": 3.8
-    },
-    {
-      "name": "Brandon Williams",
-      "team": "GS",
-      "pos": "PG",
-      "total": 66.0,
-      "avg": 16.5,
-      "owned": 0.8
-    },
-    {
-      "name": "Allen Graves",
-      "team": "TOR",
-      "pos": "SF",
-      "total": 59.75,
-      "avg": 19.92,
-      "owned": 1.0
-    },
-    {
-      "name": "Bobby Portis",
-      "team": "MIA",
-      "pos": "PF",
-      "total": 59.0,
-      "avg": 14.75,
-      "owned": 9.6
+      "total": 77.25,
+      "avg": 25.75,
+      "owned": 1.5
     },
     {
       "name": "Taylor Hendricks",
       "team": "MEM",
       "pos": "PF",
-      "total": 56.5,
-      "avg": 14.12,
+      "total": 67.75,
+      "avg": 16.94,
       "owned": 0.7
     },
     {
-      "name": "Isaiah Stewart",
-      "team": "MEM",
-      "pos": "C",
-      "total": 55.75,
-      "avg": 18.58,
-      "owned": 3.2
+      "name": "Jordan Goodwin",
+      "team": "PHX",
+      "pos": "PG",
+      "total": 65.5,
+      "avg": 16.38,
+      "owned": 2.1
     },
     {
-      "name": "Luke Kornet",
-      "team": "SA",
+      "name": "Jake LaRavia",
+      "team": "LAL",
+      "pos": "PF",
+      "total": 64.25,
+      "avg": 16.06,
+      "owned": 6.6
+    },
+    {
+      "name": "Sam Hauser",
+      "team": "BOS",
+      "pos": "SF",
+      "total": 63.5,
+      "avg": 15.88,
+      "owned": 2.3
+    },
+    {
+      "name": "Kentavious Caldwell-Pope",
+      "team": "PHI",
+      "pos": "SG",
+      "total": 63.5,
+      "avg": 15.88,
+      "owned": 1.9
+    },
+    {
+      "name": "Al Horford",
+      "team": "GS",
       "pos": "C",
-      "total": 54.5,
-      "avg": 13.62,
+      "total": 60.75,
+      "avg": 20.25,
       "owned": 1.0
+    },
+    {
+      "name": "Ziaire Williams",
+      "team": "LAL",
+      "pos": "SF",
+      "total": 55.0,
+      "avg": 13.75,
+      "owned": 2.0
     }
   ],
   "today": null,
@@ -6184,6 +6192,140 @@
     "2026-12-02": [
       {
         "id": "nikola-jokic",
+        "slot": 4,
+        "elig": [
+          4,
+          10
+        ]
+      },
+      {
+        "id": "cooper-flagg",
+        "slot": 2,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "darryn-peterson",
+        "slot": 12,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "dylan-harper",
+        "slot": 0,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "brandin-podziemski",
+        "slot": 12,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "peyton-watson",
+        "slot": 12,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "ace-bailey",
+        "slot": 12,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "davion-mitchell",
+        "slot": 12,
+        "elig": [
+          0,
+          5
+        ]
+      },
+      {
+        "id": "julian-champagnie",
+        "slot": 12,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "jalen-smith",
+        "slot": 12,
+        "elig": [
+          3,
+          4,
+          10
+        ]
+      },
+      {
+        "id": "aday-mara",
+        "slot": 10,
+        "elig": [
+          4,
+          10
+        ]
+      },
+      {
+        "id": "jared-mccain",
+        "slot": 5,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "dean-wade",
+        "slot": 13,
+        "elig": [
+          3,
+          10
+        ]
+      },
+      {
+        "id": "derrick-jones-jr",
+        "slot": 3,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "luguentz-dort",
+        "slot": 1,
+        "elig": [
+          1,
+          2,
+          5,
+          10
+        ]
+      }
+    ],
+    "2026-12-03": [
+      {
+        "id": "nikola-jokic",
         "slot": 12,
         "elig": [
           4,
@@ -6201,7 +6343,7 @@
       },
       {
         "id": "darryn-peterson",
-        "slot": 1,
+        "slot": 0,
         "elig": [
           0,
           1,
@@ -6219,7 +6361,7 @@
       },
       {
         "id": "brandin-podziemski",
-        "slot": 5,
+        "slot": 12,
         "elig": [
           0,
           1,
@@ -6237,7 +6379,7 @@
       },
       {
         "id": "ace-bailey",
-        "slot": 10,
+        "slot": 3,
         "elig": [
           2,
           3,
@@ -6245,16 +6387,8 @@
         ]
       },
       {
-        "id": "mitchell-robinson",
-        "slot": 12,
-        "elig": [
-          4,
-          10
-        ]
-      },
-      {
         "id": "davion-mitchell",
-        "slot": 0,
+        "slot": 5,
         "elig": [
           0,
           5
@@ -6280,7 +6414,7 @@
       },
       {
         "id": "aday-mara",
-        "slot": 13,
+        "slot": 10,
         "elig": [
           4,
           10
@@ -6296,14 +6430,6 @@
         ]
       },
       {
-        "id": "sidy-cissoko",
-        "slot": 12,
-        "elig": [
-          1,
-          5
-        ]
-      },
-      {
         "id": "dean-wade",
         "slot": 13,
         "elig": [
@@ -6313,10 +6439,20 @@
       },
       {
         "id": "derrick-jones-jr",
-        "slot": 3,
+        "slot": 12,
         "elig": [
           2,
           3,
+          10
+        ]
+      },
+      {
+        "id": "luguentz-dort",
+        "slot": 1,
+        "elig": [
+          1,
+          2,
+          5,
           10
         ]
       }
@@ -6798,6 +6934,34 @@
           "td": 0,
           "qd": 0,
           "pts": 21
+        }
+      },
+      {
+        "id": "espn-2026-12-02-dylan-harper",
+        "date": "2026-12-02",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 13,
+          "fgmi": 6,
+          "ftm": 5,
+          "ftmi": 2,
+          "tpm": 0,
+          "tpmi": 4,
+          "oreb": 0,
+          "reb": 4,
+          "ast": 4,
+          "stl": 0,
+          "blk": 0,
+          "to": 4,
+          "ej": 0,
+          "ff": 0,
+          "pf": 5,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 31
         }
       }
     ],
@@ -7839,6 +8003,34 @@
           "qd": 0,
           "pts": 27
         }
+      },
+      {
+        "id": "espn-2026-12-02-julian-champagnie",
+        "date": "2026-12-02",
+        "opp": "",
+        "notStarted": true,
+        "stats": {
+          "fgm": 0,
+          "fgmi": 5,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 5,
+          "oreb": 1,
+          "reb": 5,
+          "ast": 2,
+          "stl": 1,
+          "blk": 1,
+          "to": 1,
+          "ej": 0,
+          "ff": 0,
+          "pf": 2,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 0
+        }
       }
     ],
     "cooper-flagg": [
@@ -8372,6 +8564,34 @@
           "td": 0,
           "qd": 0,
           "pts": 17
+        }
+      },
+      {
+        "id": "espn-2026-12-02-cooper-flagg",
+        "date": "2026-12-02",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 10,
+          "fgmi": 14,
+          "ftm": 7,
+          "ftmi": 1,
+          "tpm": 1,
+          "tpmi": 3,
+          "oreb": 2,
+          "reb": 8,
+          "ast": 10,
+          "stl": 5,
+          "blk": 2,
+          "to": 3,
+          "ej": 0,
+          "ff": 0,
+          "pf": 4,
+          "tf": 1,
+          "dd": 1,
+          "td": 0,
+          "qd": 0,
+          "pts": 28
         }
       }
     ],
@@ -11357,6 +11577,34 @@
           "qd": 0,
           "pts": 28
         }
+      },
+      {
+        "id": "espn-2026-12-02-nikola-jokic",
+        "date": "2026-12-02",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 6,
+          "fgmi": 5,
+          "ftm": 5,
+          "ftmi": 1,
+          "tpm": 1,
+          "tpmi": 0,
+          "oreb": 0,
+          "reb": 13,
+          "ast": 11,
+          "stl": 1,
+          "blk": 2,
+          "to": 6,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 1,
+          "td": 1,
+          "qd": 0,
+          "pts": 18
+        }
       }
     ],
     "peyton-watson": [
@@ -13529,6 +13777,34 @@
           "qd": 0,
           "pts": 22
         }
+      },
+      {
+        "id": "espn-2026-12-02-aday-mara",
+        "date": "2026-12-02",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 4,
+          "fgmi": 3,
+          "ftm": 4,
+          "ftmi": 5,
+          "tpm": 0,
+          "tpmi": 0,
+          "oreb": 5,
+          "reb": 8,
+          "ast": 2,
+          "stl": 1,
+          "blk": 2,
+          "to": 1,
+          "ej": 0,
+          "ff": 0,
+          "pf": 3,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 12
+        }
       }
     ],
     "al-horford": [
@@ -13925,6 +14201,34 @@
           "qd": 0,
           "pts": 20
         }
+      },
+      {
+        "id": "espn-2026-12-02-jared-mccain",
+        "date": "2026-12-02",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 4,
+          "fgmi": 4,
+          "ftm": 2,
+          "ftmi": 0,
+          "tpm": 2,
+          "tpmi": 3,
+          "oreb": 0,
+          "reb": 0,
+          "ast": 1,
+          "stl": 1,
+          "blk": 1,
+          "to": 1,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 12
+        }
       }
     ],
     "miles-mcbride": [
@@ -14244,6 +14548,64 @@
           "td": 0,
           "qd": 0,
           "pts": 11
+        }
+      },
+      {
+        "id": "espn-2026-12-02-derrick-jones-jr",
+        "date": "2026-12-02",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 9,
+          "fgmi": 3,
+          "ftm": 5,
+          "ftmi": 0,
+          "tpm": 4,
+          "tpmi": 2,
+          "oreb": 2,
+          "reb": 7,
+          "ast": 0,
+          "stl": 1,
+          "blk": 1,
+          "to": 1,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 27
+        }
+      }
+    ],
+    "luguentz-dort": [
+      {
+        "id": "espn-2026-12-02-luguentz-dort",
+        "date": "2026-12-02",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 3,
+          "fgmi": 6,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 1,
+          "tpmi": 6,
+          "oreb": 0,
+          "reb": 0,
+          "ast": 1,
+          "stl": 2,
+          "blk": 0,
+          "to": 3,
+          "ej": 0,
+          "ff": 0,
+          "pf": 2,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 7
         }
       }
     ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:29:31.077125+00:00",
+  "updatedAt": "2026-12-04T22:16:31.901612+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -534,7 +534,7 @@
       "pos": "SG",
       "total": 89.25,
       "avg": 22.31,
-      "owned": 3.4
+      "owned": 3.3
     },
     {
       "name": "Sam Merrill",
@@ -542,7 +542,7 @@
       "pos": "SG",
       "total": 78.25,
       "avg": 26.08,
-      "owned": 1.8
+      "owned": 1.6
     },
     {
       "name": "Ryan Kalkbrenner",
@@ -566,7 +566,7 @@
       "pos": "PG",
       "total": 65.5,
       "avg": 16.38,
-      "owned": 2.0
+      "owned": 1.9
     },
     {
       "name": "Jake LaRavia",
@@ -577,20 +577,20 @@
       "owned": 6.5
     },
     {
+      "name": "Kentavious Caldwell-Pope",
+      "team": "PHI",
+      "pos": "SG",
+      "total": 63.5,
+      "avg": 15.88,
+      "owned": 2.5
+    },
+    {
       "name": "Sam Hauser",
       "team": "BOS",
       "pos": "SF",
       "total": 63.5,
       "avg": 15.88,
       "owned": 2.2
-    },
-    {
-      "name": "Kentavious Caldwell-Pope",
-      "team": "PHI",
-      "pos": "SG",
-      "total": 63.5,
-      "avg": 15.88,
-      "owned": 2.1
     },
     {
       "name": "Al Horford",
@@ -606,7 +606,7 @@
       "pos": "SG",
       "total": 57.0,
       "avg": 14.25,
-      "owned": 3.3
+      "owned": 3.0
     }
   ],
   "today": null,

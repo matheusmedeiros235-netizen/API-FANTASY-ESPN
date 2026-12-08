@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:27:13.882146+00:00",
+  "updatedAt": "2026-12-08T06:57:50.897543+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -341,7 +341,7 @@
     "2026-12-04": 36.0,
     "2026-12-05": 28.25,
     "2026-12-06": 127.25,
-    "2026-12-07": 0.0
+    "2026-12-07": 59.0
   },
   "table": [
     {
@@ -528,7 +528,7 @@
       "pos": "SG",
       "total": 87.75,
       "avg": 29.25,
-      "owned": 1.4
+      "owned": 1.2
     },
     {
       "name": "Ziaire Williams",
@@ -539,20 +539,28 @@
       "owned": 2.2
     },
     {
-      "name": "Jordan Walsh",
-      "team": "BOS",
-      "pos": "SF",
-      "total": 69.25,
-      "avg": 23.08,
-      "owned": 0.7
-    },
-    {
       "name": "AJ Green",
       "team": "MIL",
       "pos": "SG",
       "total": 58.25,
       "avg": 19.42,
       "owned": 0.6
+    },
+    {
+      "name": "Obi Toppin",
+      "team": "IND",
+      "pos": "PF",
+      "total": 53.75,
+      "avg": 17.92,
+      "owned": 4.9
+    },
+    {
+      "name": "Noah Clowney",
+      "team": "BKN",
+      "pos": "PF",
+      "total": 52.25,
+      "avg": 17.42,
+      "owned": 1.0
     },
     {
       "name": "Baylor Scheierman",
@@ -568,7 +576,7 @@
       "pos": "PG",
       "total": 46.0,
       "avg": 23.0,
-      "owned": 1.6
+      "owned": 1.5
     },
     {
       "name": "Jaylen Wells",
@@ -576,7 +584,15 @@
       "pos": "SF",
       "total": 45.5,
       "avg": 15.17,
-      "owned": 8.0
+      "owned": 9.2
+    },
+    {
+      "name": "Nikola Jovic",
+      "team": "MIA",
+      "pos": "PF",
+      "total": 44.25,
+      "avg": 14.75,
+      "owned": 1.1
     },
     {
       "name": "Mitchell Robinson",
@@ -584,15 +600,7 @@
       "pos": "C",
       "total": 43.75,
       "avg": 14.58,
-      "owned": 9.1
-    },
-    {
-      "name": "Noah Clowney",
-      "team": "BKN",
-      "pos": "PF",
-      "total": 41.0,
-      "avg": 20.5,
-      "owned": 1.0
+      "owned": 9.2
     },
     {
       "name": "Carter Bryant",
@@ -608,15 +616,7 @@
       "pos": "SF",
       "total": 39.25,
       "avg": 13.08,
-      "owned": 2.3
-    },
-    {
-      "name": "Luguentz Dort",
-      "team": "ATL",
-      "pos": "SG",
-      "total": 39.0,
-      "avg": 13.0,
-      "owned": 3.0
+      "owned": 2.4
     }
   ],
   "today": null,
@@ -11160,6 +11160,34 @@
           "qd": 0,
           "pts": 16
         }
+      },
+      {
+        "id": "espn-2026-12-07-davion-mitchell",
+        "date": "2026-12-07",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 3,
+          "fgmi": 8,
+          "ftm": 4,
+          "ftmi": 2,
+          "tpm": 1,
+          "tpmi": 2,
+          "oreb": 1,
+          "reb": 2,
+          "ast": 8,
+          "stl": 0,
+          "blk": 0,
+          "to": 4,
+          "ej": 0,
+          "ff": 0,
+          "pf": 2,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 11
+        }
       }
     ],
     "gradey-dick": [
@@ -11751,6 +11779,34 @@
           "td": 0,
           "qd": 0,
           "pts": 13
+        }
+      },
+      {
+        "id": "espn-2026-12-07-jalen-smith",
+        "date": "2026-12-07",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 1,
+          "fgmi": 7,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 5,
+          "oreb": 0,
+          "reb": 5,
+          "ast": 1,
+          "stl": 0,
+          "blk": 1,
+          "to": 3,
+          "ej": 0,
+          "ff": 0,
+          "pf": 2,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 2
         }
       }
     ],
@@ -13497,6 +13553,34 @@
           "td": 0,
           "qd": 0,
           "pts": 21
+        }
+      },
+      {
+        "id": "espn-2026-12-07-brandin-podziemski",
+        "date": "2026-12-07",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 4,
+          "fgmi": 7,
+          "ftm": 1,
+          "ftmi": 3,
+          "tpm": 3,
+          "tpmi": 5,
+          "oreb": 2,
+          "reb": 9,
+          "ast": 1,
+          "stl": 1,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 2,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 12
         }
       }
     ],
@@ -15629,6 +15713,36 @@
           "td": 0,
           "qd": 0,
           "pts": 7
+        }
+      }
+    ],
+    "danny-wolf": [
+      {
+        "id": "espn-2026-12-07-danny-wolf",
+        "date": "2026-12-07",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 8,
+          "fgmi": 4,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 6,
+          "tpmi": 2,
+          "oreb": 2,
+          "reb": 10,
+          "ast": 4,
+          "stl": 0,
+          "blk": 0,
+          "to": 2,
+          "ej": 0,
+          "ff": 0,
+          "pf": 3,
+          "tf": 0,
+          "dd": 1,
+          "td": 0,
+          "qd": 0,
+          "pts": 22
         }
       }
     ]

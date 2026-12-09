@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:21:37.874294+00:00",
+  "updatedAt": "2026-12-09T05:16:03.137835+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -342,7 +342,7 @@
     "2026-12-05": 28.25,
     "2026-12-06": 127.25,
     "2026-12-07": 59.0,
-    "2026-12-08": 0.0
+    "2026-12-08": 96.75
   },
   "table": [
     {
@@ -529,15 +529,15 @@
       "pos": "SG",
       "total": 87.75,
       "avg": 29.25,
-      "owned": 1.2
+      "owned": 1.1
     },
     {
-      "name": "Ziaire Williams",
-      "team": "LAL",
-      "pos": "SF",
-      "total": 59.0,
-      "avg": 29.5,
-      "owned": 2.2
+      "name": "Taylor Hendricks",
+      "team": "MEM",
+      "pos": "PF",
+      "total": 74.75,
+      "avg": 18.69,
+      "owned": 2.0
     },
     {
       "name": "Obi Toppin",
@@ -546,6 +546,22 @@
       "total": 53.75,
       "avg": 17.92,
       "owned": 4.9
+    },
+    {
+      "name": "Mitchell Robinson",
+      "team": "BOS",
+      "pos": "C",
+      "total": 51.0,
+      "avg": 17.0,
+      "owned": 9.6
+    },
+    {
+      "name": "Jordan Walsh",
+      "team": "BOS",
+      "pos": "SF",
+      "total": 49.0,
+      "avg": 16.33,
+      "owned": 1.8
     },
     {
       "name": "Quenton Jackson",
@@ -564,12 +580,28 @@
       "owned": 1.1
     },
     {
+      "name": "Sam Hauser",
+      "team": "BOS",
+      "pos": "SF",
+      "total": 40.5,
+      "avg": 13.5,
+      "owned": 2.7
+    },
+    {
       "name": "Luguentz Dort",
       "team": "ATL",
       "pos": "SG",
       "total": 39.0,
       "avg": 13.0,
-      "owned": 2.8
+      "owned": 2.7
+    },
+    {
+      "name": "Ryan Kalkbrenner",
+      "team": "CHA",
+      "pos": "C",
+      "total": 37.25,
+      "avg": 18.62,
+      "owned": 1.5
     },
     {
       "name": "Brandon Williams",
@@ -580,44 +612,12 @@
       "owned": 0.8
     },
     {
-      "name": "AJ Green",
-      "team": "MIL",
-      "pos": "SG",
-      "total": 32.0,
-      "avg": 16.0,
-      "owned": 0.6
-    },
-    {
-      "name": "Miles McBride",
-      "team": "NY",
-      "pos": "SG",
-      "total": 30.75,
-      "avg": 10.25,
-      "owned": 1.0
-    },
-    {
-      "name": "Kyle Filipowski",
-      "team": "UTAH",
-      "pos": "C",
-      "total": 28.75,
-      "avg": 9.58,
-      "owned": 3.0
-    },
-    {
-      "name": "Sam Hauser",
-      "team": "BOS",
+      "name": "Ronald Holland II",
+      "team": "DET",
       "pos": "SF",
-      "total": 28.75,
-      "avg": 14.38,
-      "owned": 2.6
-    },
-    {
-      "name": "Noah Clowney",
-      "team": "BKN",
-      "pos": "PF",
-      "total": 28.25,
-      "avg": 14.12,
-      "owned": 0.9
+      "total": 31.5,
+      "avg": 15.75,
+      "owned": 0.6
     }
   ],
   "today": null,
@@ -7670,6 +7670,34 @@
           "qd": 0,
           "pts": 31
         }
+      },
+      {
+        "id": "espn-2026-12-08-dylan-harper",
+        "date": "2026-12-08",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 2,
+          "fgmi": 1,
+          "ftm": 1,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 1,
+          "oreb": 1,
+          "reb": 1,
+          "ast": 0,
+          "stl": 1,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 5
+        }
       }
     ],
     "mitchell-robinson": [
@@ -8757,6 +8785,34 @@
           "stl": 3,
           "blk": 3,
           "to": 1,
+          "ej": 0,
+          "ff": 0,
+          "pf": 2,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 6
+        }
+      },
+      {
+        "id": "espn-2026-12-08-julian-champagnie",
+        "date": "2026-12-08",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 2,
+          "fgmi": 8,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 2,
+          "tpmi": 7,
+          "oreb": 1,
+          "reb": 7,
+          "ast": 2,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
           "ej": 0,
           "ff": 0,
           "pf": 2,

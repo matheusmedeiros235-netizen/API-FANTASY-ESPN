@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:56:54.432061+00:00",
+  "updatedAt": "2026-12-10T23:42:33.213767+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -343,7 +343,8 @@
     "2026-12-06": 127.25,
     "2026-12-07": 59.0,
     "2026-12-08": 98.5,
-    "2026-12-09": 0.0
+    "2026-12-09": 0.0,
+    "2026-12-10": 0.0
   },
   "table": [
     {
@@ -525,44 +526,12 @@
   ],
   "freeAgents": [
     {
-      "name": "Allen Graves",
-      "team": "TOR",
-      "pos": "SF",
-      "total": 54.5,
-      "avg": 27.25,
-      "owned": 3.1
-    },
-    {
-      "name": "Taylor Hendricks",
-      "team": "MEM",
-      "pos": "PF",
-      "total": 52.75,
-      "avg": 17.58,
-      "owned": 2.0
-    },
-    {
-      "name": "Mitchell Robinson",
-      "team": "BOS",
-      "pos": "C",
-      "total": 51.0,
-      "avg": 17.0,
-      "owned": 9.7
-    },
-    {
       "name": "Sam Merrill",
       "team": "CLE",
       "pos": "SG",
       "total": 50.0,
       "avg": 25.0,
       "owned": 1.1
-    },
-    {
-      "name": "Jordan Walsh",
-      "team": "BOS",
-      "pos": "SF",
-      "total": 49.0,
-      "avg": 16.33,
-      "owned": 1.7
     },
     {
       "name": "Nikola Jovic",
@@ -573,44 +542,20 @@
       "owned": 1.1
     },
     {
-      "name": "Sam Hauser",
+      "name": "Jordan Walsh",
       "team": "BOS",
       "pos": "SF",
-      "total": 40.5,
-      "avg": 13.5,
-      "owned": 2.8
-    },
-    {
-      "name": "Obi Toppin",
-      "team": "IND",
-      "pos": "PF",
-      "total": 38.25,
-      "avg": 19.12,
-      "owned": 4.8
-    },
-    {
-      "name": "Ryan Kalkbrenner",
-      "team": "CHA",
-      "pos": "C",
-      "total": 37.25,
-      "avg": 18.62,
-      "owned": 1.5
-    },
-    {
-      "name": "Quenton Jackson",
-      "team": "IND",
-      "pos": "PG",
-      "total": 33.25,
-      "avg": 33.25,
+      "total": 39.75,
+      "avg": 19.88,
       "owned": 1.4
     },
     {
-      "name": "Noah Clowney",
-      "team": "BKN",
+      "name": "Taylor Hendricks",
+      "team": "MEM",
       "pos": "PF",
-      "total": 28.25,
-      "avg": 14.12,
-      "owned": 0.9
+      "total": 34.25,
+      "avg": 17.12,
+      "owned": 1.7
     },
     {
       "name": "Isaiah Collier",
@@ -619,6 +564,62 @@
       "total": 27.5,
       "avg": 27.5,
       "owned": 1.9
+    },
+    {
+      "name": "Obi Toppin",
+      "team": "IND",
+      "pos": "PF",
+      "total": 24.75,
+      "avg": 24.75,
+      "owned": 4.8
+    },
+    {
+      "name": "Bilal Coulibaly",
+      "team": "WAS",
+      "pos": "SF",
+      "total": 21.0,
+      "avg": 10.5,
+      "owned": 3.0
+    },
+    {
+      "name": "Brandon Williams",
+      "team": "GS",
+      "pos": "PG",
+      "total": 20.5,
+      "avg": 20.5,
+      "owned": 0.8
+    },
+    {
+      "name": "Tre Johnson",
+      "team": "WAS",
+      "pos": "SG",
+      "total": 17.0,
+      "avg": 8.5,
+      "owned": 1.1
+    },
+    {
+      "name": "Kyle Filipowski",
+      "team": "UTAH",
+      "pos": "C",
+      "total": 16.5,
+      "avg": 8.25,
+      "owned": 2.9
+    },
+    {
+      "name": "Sidy Cissoko",
+      "team": "POR",
+      "pos": "SG",
+      "total": 15.75,
+      "avg": 7.88,
+      "owned": 1.0
+    },
+    {
+      "name": "Robert Williams III",
+      "team": "POR",
+      "pos": "C",
+      "total": 15.5,
+      "avg": 15.5,
+      "owned": 2.8
     }
   ],
   "today": null,
@@ -7220,6 +7221,139 @@
       {
         "id": "jalen-smith",
         "slot": 3,
+        "elig": [
+          3,
+          4,
+          10
+        ]
+      },
+      {
+        "id": "aday-mara",
+        "slot": 10,
+        "elig": [
+          4,
+          10
+        ]
+      },
+      {
+        "id": "jared-mccain",
+        "slot": 12,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "dean-wade",
+        "slot": 13,
+        "elig": [
+          3,
+          10
+        ]
+      },
+      {
+        "id": "derrick-jones-jr",
+        "slot": 12,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "danny-wolf",
+        "slot": 12,
+        "elig": [
+          3,
+          4,
+          10
+        ]
+      }
+    ],
+    "2026-12-10": [
+      {
+        "id": "nikola-jokic",
+        "slot": 4,
+        "elig": [
+          4,
+          10
+        ]
+      },
+      {
+        "id": "cooper-flagg",
+        "slot": 2,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "darryn-peterson",
+        "slot": 1,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "dylan-harper",
+        "slot": 12,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "brandin-podziemski",
+        "slot": 5,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "peyton-watson",
+        "slot": 12,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "ace-bailey",
+        "slot": 3,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "davion-mitchell",
+        "slot": 0,
+        "elig": [
+          0,
+          5
+        ]
+      },
+      {
+        "id": "julian-champagnie",
+        "slot": 12,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "jalen-smith",
+        "slot": 12,
         "elig": [
           3,
           4,

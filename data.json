@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:55:59.175697+00:00",
+  "updatedAt": "2026-12-17T19:29:28.602794+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -589,7 +589,7 @@
       "pos": "PF",
       "total": 83.5,
       "avg": 20.88,
-      "owned": 1.1
+      "owned": 1.0
     },
     {
       "name": "Buddy Hield",
@@ -621,7 +621,7 @@
       "pos": "PF",
       "total": 69.75,
       "avg": 17.44,
-      "owned": 8.5
+      "owned": 8.2
     },
     {
       "name": "Marcus Smart",
@@ -629,7 +629,7 @@
       "pos": "SG",
       "total": 65.75,
       "avg": 16.44,
-      "owned": 1.1
+      "owned": 1.0
     },
     {
       "name": "Bennett Stirtz",
@@ -640,12 +640,20 @@
       "owned": 1.1
     },
     {
+      "name": "Ryan Conwell",
+      "team": "MIA",
+      "pos": "SG",
+      "total": 63.5,
+      "avg": 15.88,
+      "owned": 0.7
+    },
+    {
       "name": "Naji Marshall",
       "team": "DAL",
       "pos": "SF",
       "total": 60.5,
       "avg": 20.17,
-      "owned": 7.5
+      "owned": 8.3
     },
     {
       "name": "Brandon Williams",
@@ -654,14 +662,6 @@
       "total": 59.75,
       "avg": 14.94,
       "owned": 0.8
-    },
-    {
-      "name": "Ousmane Dieng",
-      "team": "MIL",
-      "pos": "SF",
-      "total": 58.25,
-      "avg": 14.56,
-      "owned": 1.4
     }
   ],
   "today": null,

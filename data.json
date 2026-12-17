@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:44:12.945465+00:00",
+  "updatedAt": "2026-12-17T01:40:54.867830+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -104,13 +104,6 @@
       "name": "Peyton Watson",
       "team": "CLE",
       "pos": "SF",
-      "active": true
-    },
-    {
-      "id": "tyrese-proctor",
-      "name": "Tyrese Proctor",
-      "team": "CLE",
-      "pos": "SG",
       "active": true
     },
     {
@@ -229,6 +222,13 @@
       "id": "tre-johnson",
       "name": "Tre Johnson",
       "team": "WAS",
+      "pos": "SG",
+      "active": false
+    },
+    {
+      "id": "tyrese-proctor",
+      "name": "Tyrese Proctor",
+      "team": "CLE",
       "pos": "SG",
       "active": false
     }
@@ -357,7 +357,7 @@
     "2026-12-13": 110.25,
     "2026-12-14": 216.75,
     "2026-12-15": 0.0,
-    "2026-12-16": 0.0
+    "2026-12-16": 64.5
   },
   "table": [
     {
@@ -542,33 +542,57 @@
       "name": "Isaac Okoro",
       "team": "CHI",
       "pos": "SF",
-      "total": 82.75,
-      "avg": 27.58,
+      "total": 83.25,
+      "avg": 20.81,
       "owned": 0.8
     },
     {
       "name": "Noah Clowney",
       "team": "BKN",
       "pos": "PF",
-      "total": 79.0,
-      "avg": 26.33,
-      "owned": 1.2
-    },
-    {
-      "name": "Sam Hauser",
-      "team": "BOS",
-      "pos": "SF",
-      "total": 65.5,
-      "avg": 32.75,
-      "owned": 2.4
+      "total": 77.25,
+      "avg": 19.31,
+      "owned": 1.3
     },
     {
       "name": "Jordan Goodwin",
       "team": "PHX",
       "pos": "PG",
-      "total": 58.75,
-      "avg": 19.58,
+      "total": 75.25,
+      "avg": 18.81,
       "owned": 1.4
+    },
+    {
+      "name": "Danny Wolf",
+      "team": "BKN",
+      "pos": "PF",
+      "total": 72.75,
+      "avg": 18.19,
+      "owned": 9.2
+    },
+    {
+      "name": "Sam Hauser",
+      "team": "BOS",
+      "pos": "SF",
+      "total": 71.5,
+      "avg": 23.83,
+      "owned": 2.5
+    },
+    {
+      "name": "Buddy Hield",
+      "team": "CHI",
+      "pos": "SG",
+      "total": 69.0,
+      "avg": 17.25,
+      "owned": 6.0
+    },
+    {
+      "name": "Oso Ighodaro",
+      "team": "PHX",
+      "pos": "PF",
+      "total": 53.5,
+      "avg": 13.38,
+      "owned": 11.8
     },
     {
       "name": "Nikola Jovic",
@@ -582,57 +606,33 @@
       "name": "Isaiah Stewart",
       "team": "MEM",
       "pos": "C",
-      "total": 53.0,
-      "avg": 26.5,
+      "total": 52.75,
+      "avg": 17.58,
       "owned": 3.4
+    },
+    {
+      "name": "Brandon Williams",
+      "team": "GS",
+      "pos": "PG",
+      "total": 51.0,
+      "avg": 12.75,
+      "owned": 0.8
     },
     {
       "name": "Bennett Stirtz",
       "team": "OKC",
       "pos": "PG",
       "total": 50.75,
-      "avg": 25.38,
-      "owned": 1.2
-    },
-    {
-      "name": "Buddy Hield",
-      "team": "CHI",
-      "pos": "SG",
-      "total": 50.5,
-      "avg": 16.83,
-      "owned": 6.2
-    },
-    {
-      "name": "Ja'Kobi Gillespie",
-      "team": "SA",
-      "pos": "PG",
-      "total": 48.0,
-      "avg": 24.0,
-      "owned": 3.8
-    },
-    {
-      "name": "Brandon Williams",
-      "team": "GS",
-      "pos": "PG",
-      "total": 41.25,
-      "avg": 13.75,
-      "owned": 0.7
-    },
-    {
-      "name": "Marcus Smart",
-      "team": "HOU",
-      "pos": "SG",
-      "total": 40.25,
-      "avg": 13.42,
+      "avg": 16.92,
       "owned": 1.1
     },
     {
-      "name": "Oso Ighodaro",
-      "team": "PHX",
+      "name": "Morez Johnson Jr.",
+      "team": "DAL",
       "pos": "PF",
-      "total": 39.0,
-      "avg": 13.0,
-      "owned": 11.8
+      "total": 47.25,
+      "avg": 15.75,
+      "owned": 2.5
     }
   ],
   "today": null,
@@ -8119,7 +8119,7 @@
       },
       {
         "id": "dylan-harper",
-        "slot": 12,
+        "slot": 1,
         "elig": [
           0,
           1,
@@ -8137,7 +8137,7 @@
       },
       {
         "id": "peyton-watson",
-        "slot": 3,
+        "slot": 12,
         "elig": [
           2,
           3,
@@ -8146,7 +8146,7 @@
       },
       {
         "id": "ace-bailey",
-        "slot": 12,
+        "slot": 3,
         "elig": [
           2,
           3,
@@ -8189,7 +8189,7 @@
       },
       {
         "id": "jared-mccain",
-        "slot": 1,
+        "slot": 12,
         "elig": [
           0,
           1,
@@ -8198,7 +8198,7 @@
       },
       {
         "id": "dean-wade",
-        "slot": 13,
+        "slot": 12,
         "elig": [
           3,
           10
@@ -8220,14 +8220,6 @@
           3,
           4,
           10
-        ]
-      },
-      {
-        "id": "tyrese-proctor",
-        "slot": 12,
-        "elig": [
-          1,
-          5
         ]
       }
     ]
@@ -8792,6 +8784,34 @@
           "td": 0,
           "qd": 0,
           "pts": 5
+        }
+      },
+      {
+        "id": "espn-2026-12-16-dylan-harper",
+        "date": "2026-12-16",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 3,
+          "fgmi": 6,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 2,
+          "oreb": 0,
+          "reb": 3,
+          "ast": 4,
+          "stl": 1,
+          "blk": 0,
+          "to": 1,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 6
         }
       }
     ],
@@ -9973,6 +9993,34 @@
           "qd": 0,
           "pts": 6
         }
+      },
+      {
+        "id": "espn-2026-12-16-julian-champagnie",
+        "date": "2026-12-16",
+        "opp": "",
+        "notStarted": true,
+        "stats": {
+          "fgm": 1,
+          "fgmi": 5,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 1,
+          "tpmi": 3,
+          "oreb": 2,
+          "reb": 4,
+          "ast": 2,
+          "stl": 1,
+          "blk": 1,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 3
+        }
       }
     ],
     "cooper-flagg": [
@@ -10618,6 +10666,34 @@
           "td": 0,
           "qd": 0,
           "pts": 35
+        }
+      },
+      {
+        "id": "espn-2026-12-16-cooper-flagg",
+        "date": "2026-12-16",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 3,
+          "fgmi": 5,
+          "ftm": 5,
+          "ftmi": 1,
+          "tpm": 0,
+          "tpmi": 2,
+          "oreb": 3,
+          "reb": 6,
+          "ast": 10,
+          "stl": 1,
+          "blk": 1,
+          "to": 2,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 1,
+          "td": 0,
+          "qd": 0,
+          "pts": 11
         }
       }
     ],
@@ -12135,6 +12211,34 @@
           "qd": 0,
           "pts": 17
         }
+      },
+      {
+        "id": "espn-2026-12-16-ace-bailey",
+        "date": "2026-12-16",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 3,
+          "fgmi": 1,
+          "ftm": 1,
+          "ftmi": 1,
+          "tpm": 1,
+          "tpmi": 1,
+          "oreb": 0,
+          "reb": 0,
+          "ast": 0,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 2,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 8
+        }
       }
     ],
     "davion-mitchell": [
@@ -12836,6 +12940,34 @@
           "td": 0,
           "qd": 0,
           "pts": 10
+        }
+      },
+      {
+        "id": "espn-2026-12-16-davion-mitchell",
+        "date": "2026-12-16",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 1,
+          "fgmi": 0,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 0,
+          "oreb": 0,
+          "reb": 1,
+          "ast": 2,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 2
         }
       }
     ],
@@ -13540,6 +13672,34 @@
           "td": 0,
           "qd": 0,
           "pts": 4
+        }
+      },
+      {
+        "id": "espn-2026-12-16-jalen-smith",
+        "date": "2026-12-16",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 1,
+          "fgmi": 2,
+          "ftm": 2,
+          "ftmi": 0,
+          "tpm": 1,
+          "tpmi": 1,
+          "oreb": 0,
+          "reb": 0,
+          "ast": 0,
+          "stl": 1,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 5
         }
       }
     ],
@@ -14921,6 +15081,34 @@
           "qd": 0,
           "pts": 10
         }
+      },
+      {
+        "id": "espn-2026-12-16-peyton-watson",
+        "date": "2026-12-16",
+        "opp": "",
+        "notStarted": true,
+        "stats": {
+          "fgm": 1,
+          "fgmi": 3,
+          "ftm": 2,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 2,
+          "oreb": 0,
+          "reb": 2,
+          "ast": 0,
+          "stl": 2,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 4
+        }
       }
     ],
     "brandin-podziemski": [
@@ -15566,6 +15754,34 @@
           "td": 0,
           "qd": 0,
           "pts": 4
+        }
+      },
+      {
+        "id": "espn-2026-12-16-brandin-podziemski",
+        "date": "2026-12-16",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 4,
+          "fgmi": 4,
+          "ftm": 4,
+          "ftmi": 0,
+          "tpm": 1,
+          "tpmi": 3,
+          "oreb": 0,
+          "reb": 3,
+          "ast": 3,
+          "stl": 3,
+          "blk": 0,
+          "to": 3,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 13
         }
       }
     ],
@@ -16839,6 +17055,34 @@
           "qd": 0,
           "pts": 17
         }
+      },
+      {
+        "id": "espn-2026-12-16-aday-mara",
+        "date": "2026-12-16",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 3,
+          "fgmi": 0,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 0,
+          "oreb": 0,
+          "reb": 1,
+          "ast": 0,
+          "stl": 1,
+          "blk": 1,
+          "to": 1,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 6
+        }
       }
     ],
     "al-horford": [
@@ -17347,6 +17591,34 @@
           "qd": 0,
           "pts": 17
         }
+      },
+      {
+        "id": "espn-2026-12-16-jared-mccain",
+        "date": "2026-12-16",
+        "opp": "",
+        "notStarted": true,
+        "stats": {
+          "fgm": 2,
+          "fgmi": 2,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 1,
+          "tpmi": 2,
+          "oreb": 0,
+          "reb": 0,
+          "ast": 1,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 5
+        }
       }
     ],
     "miles-mcbride": [
@@ -17779,6 +18051,34 @@
           "qd": 0,
           "pts": 16
         }
+      },
+      {
+        "id": "espn-2026-12-16-derrick-jones-jr",
+        "date": "2026-12-16",
+        "opp": "",
+        "notStarted": true,
+        "stats": {
+          "fgm": 3,
+          "fgmi": 2,
+          "ftm": 2,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 2,
+          "oreb": 0,
+          "reb": 3,
+          "ast": 0,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 8
+        }
       }
     ],
     "luguentz-dort": [
@@ -17980,6 +18280,34 @@
           "td": 0,
           "qd": 0,
           "pts": 0
+        }
+      },
+      {
+        "id": "espn-2026-12-16-danny-wolf",
+        "date": "2026-12-16",
+        "opp": "",
+        "notStarted": true,
+        "stats": {
+          "fgm": 2,
+          "fgmi": 0,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 1,
+          "tpmi": 0,
+          "oreb": 2,
+          "reb": 3,
+          "ast": 1,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 2,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 5
         }
       }
     ],

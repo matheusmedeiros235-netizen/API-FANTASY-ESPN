@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:29:28.602794+00:00",
+  "updatedAt": "2026-12-18T00:06:55.507549+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -597,7 +597,7 @@
       "pos": "SG",
       "total": 81.5,
       "avg": 20.38,
-      "owned": 5.9
+      "owned": 5.8
     },
     {
       "name": "Sam Hauser",
@@ -605,7 +605,7 @@
       "pos": "SF",
       "total": 79.0,
       "avg": 26.33,
-      "owned": 2.4
+      "owned": 2.3
     },
     {
       "name": "Isaiah Stewart",
@@ -621,7 +621,7 @@
       "pos": "PF",
       "total": 69.75,
       "avg": 17.44,
-      "owned": 8.2
+      "owned": 8.0
     },
     {
       "name": "Marcus Smart",
@@ -653,7 +653,7 @@
       "pos": "SF",
       "total": 60.5,
       "avg": 20.17,
-      "owned": 8.3
+      "owned": 9.4
     },
     {
       "name": "Brandon Williams",

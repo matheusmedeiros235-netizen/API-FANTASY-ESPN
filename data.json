@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:33:48.361882+00:00",
+  "updatedAt": "2026-12-18T19:25:45.185311+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -593,12 +593,20 @@
       "owned": 1.0
     },
     {
+      "name": "Christian Anderson",
+      "team": "CHA",
+      "pos": "PG",
+      "total": 63.25,
+      "avg": 21.08,
+      "owned": 0.7
+    },
+    {
       "name": "Naji Marshall",
       "team": "DAL",
       "pos": "SF",
       "total": 58.5,
       "avg": 19.5,
-      "owned": 9.1
+      "owned": 8.9
     },
     {
       "name": "Ousmane Dieng",
@@ -607,14 +615,6 @@
       "total": 54.25,
       "avg": 18.08,
       "owned": 1.4
-    },
-    {
-      "name": "Jaylen Wells",
-      "team": "MEM",
-      "pos": "SF",
-      "total": 53.5,
-      "avg": 17.83,
-      "owned": 6.3
     },
     {
       "name": "Ryan Kalkbrenner",
@@ -633,14 +633,6 @@
       "owned": 28.7
     },
     {
-      "name": "Ronald Holland II",
-      "team": "DET",
-      "pos": "SF",
-      "total": 48.75,
-      "avg": 16.25,
-      "owned": 0.6
-    },
-    {
       "name": "Marcus Smart",
       "team": "HOU",
       "pos": "SG",
@@ -654,7 +646,7 @@
       "pos": "SG",
       "total": 48.25,
       "avg": 16.08,
-      "owned": 2.9
+      "owned": 2.8
     },
     {
       "name": "Ja'Kobi Gillespie",
@@ -663,6 +655,14 @@
       "total": 46.75,
       "avg": 15.58,
       "owned": 1.1
+    },
+    {
+      "name": "Jerami Grant",
+      "team": "MEM",
+      "pos": "PF",
+      "total": 46.25,
+      "avg": 15.42,
+      "owned": 6.2
     }
   ],
   "today": null,

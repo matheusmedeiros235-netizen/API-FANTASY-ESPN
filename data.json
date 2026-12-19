@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:25:45.185311+00:00",
+  "updatedAt": "2026-12-19T00:02:24.436976+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -574,7 +574,7 @@
       "pos": "SF",
       "total": 79.0,
       "avg": 26.33,
-      "owned": 2.4
+      "owned": 2.5
     },
     {
       "name": "Isaiah Stewart",
@@ -582,7 +582,7 @@
       "pos": "C",
       "total": 71.75,
       "avg": 23.92,
-      "owned": 3.5
+      "owned": 3.6
     },
     {
       "name": "Noah Clowney",
@@ -606,7 +606,7 @@
       "pos": "SF",
       "total": 58.5,
       "avg": 19.5,
-      "owned": 8.9
+      "owned": 8.7
     },
     {
       "name": "Ousmane Dieng",
@@ -646,7 +646,7 @@
       "pos": "SG",
       "total": 48.25,
       "avg": 16.08,
-      "owned": 2.8
+      "owned": 2.6
     },
     {
       "name": "Ja'Kobi Gillespie",
@@ -654,7 +654,7 @@
       "pos": "PG",
       "total": 46.75,
       "avg": 15.58,
-      "owned": 1.1
+      "owned": 1.0
     },
     {
       "name": "Jerami Grant",
@@ -8478,7 +8478,7 @@
       },
       {
         "id": "jared-mccain",
-        "slot": 12,
+        "slot": 1,
         "elig": [
           0,
           1,
@@ -8487,7 +8487,7 @@
       },
       {
         "id": "dean-wade",
-        "slot": 13,
+        "slot": 12,
         "elig": [
           3,
           10
@@ -8513,7 +8513,7 @@
       },
       {
         "id": "scottie-barnes",
-        "slot": 1,
+        "slot": 13,
         "elig": [
           1,
           2,

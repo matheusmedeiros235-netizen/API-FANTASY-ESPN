@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:59:08.887366+00:00",
+  "updatedAt": "2026-12-19T23:41:04.346676+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -388,7 +388,7 @@
     "2026-12-16": 171.25,
     "2026-12-17": 68.5,
     "2026-12-18": 201.5,
-    "2026-12-19": 0.0
+    "2026-12-19": 20.75
   },
   "table": [
     {
@@ -586,20 +586,36 @@
       "owned": 1.7
     },
     {
-      "name": "Christian Anderson",
-      "team": "CHA",
-      "pos": "PG",
-      "total": 84.75,
-      "avg": 21.19,
-      "owned": 1.2
-    },
-    {
       "name": "Noah Clowney",
       "team": "BKN",
       "pos": "PF",
       "total": 79.5,
       "avg": 19.88,
       "owned": 0.9
+    },
+    {
+      "name": "Mitchell Robinson",
+      "team": "BOS",
+      "pos": "C",
+      "total": 75.75,
+      "avg": 25.25,
+      "owned": 9.3
+    },
+    {
+      "name": "Ajay Mitchell",
+      "team": "OKC",
+      "pos": "PG",
+      "total": 75.5,
+      "avg": 25.17,
+      "owned": 49.9
+    },
+    {
+      "name": "Buddy Hield",
+      "team": "CHI",
+      "pos": "SG",
+      "total": 75.0,
+      "avg": 18.75,
+      "owned": 7.2
     },
     {
       "name": "Marcus Smart",
@@ -615,15 +631,7 @@
       "pos": "C",
       "total": 72.75,
       "avg": 18.19,
-      "owned": 3.4
-    },
-    {
-      "name": "Ronald Holland II",
-      "team": "DET",
-      "pos": "SF",
-      "total": 70.0,
-      "avg": 17.5,
-      "owned": 0.6
+      "owned": 3.3
     },
     {
       "name": "Nikola Vucevic",
@@ -631,7 +639,7 @@
       "pos": "C",
       "total": 69.0,
       "avg": 17.25,
-      "owned": 28.9
+      "owned": 29.0
     },
     {
       "name": "Ousmane Dieng",
@@ -642,28 +650,20 @@
       "owned": 1.2
     },
     {
-      "name": "Brandon Williams",
-      "team": "GS",
-      "pos": "PG",
-      "total": 59.0,
-      "avg": 14.75,
-      "owned": 0.8
+      "name": "Kris Murray",
+      "team": "MEM",
+      "pos": "PF",
+      "total": 61.0,
+      "avg": 15.25,
+      "owned": 1.4
     },
     {
       "name": "Dennis Schroder",
       "team": "CHA",
       "pos": "PG",
-      "total": 58.25,
-      "avg": 14.56,
+      "total": 60.25,
+      "avg": 12.05,
       "owned": 2.8
-    },
-    {
-      "name": "Ryan Conwell",
-      "team": "MIA",
-      "pos": "SG",
-      "total": 57.25,
-      "avg": 14.31,
-      "owned": 0.8
     }
   ],
   "today": null,

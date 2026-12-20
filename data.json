@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:59:39.291224+00:00",
+  "updatedAt": "2026-12-20T18:59:11.406331+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -576,7 +576,7 @@
       "pos": "SF",
       "total": 98.0,
       "avg": 24.5,
-      "owned": 2.5
+      "owned": 2.7
     },
     {
       "name": "Buddy Hield",
@@ -584,7 +584,7 @@
       "pos": "SG",
       "total": 92.0,
       "avg": 18.4,
-      "owned": 6.4
+      "owned": 6.1
     },
     {
       "name": "Nikola Vucevic",
@@ -608,7 +608,7 @@
       "pos": "C",
       "total": 75.75,
       "avg": 25.25,
-      "owned": 9.4
+      "owned": 9.5
     },
     {
       "name": "Ajay Mitchell",
@@ -616,7 +616,7 @@
       "pos": "PG",
       "total": 75.5,
       "avg": 25.17,
-      "owned": 43.3
+      "owned": 40.2
     },
     {
       "name": "Marcus Smart",
@@ -640,7 +640,7 @@
       "pos": "SG",
       "total": 66.0,
       "avg": 22.0,
-      "owned": 1.9
+      "owned": 2.0
     },
     {
       "name": "Collin Sexton",
@@ -648,7 +648,7 @@
       "pos": "SG",
       "total": 59.25,
       "avg": 14.81,
-      "owned": 16.9
+      "owned": 16.8
     },
     {
       "name": "Ousmane Dieng",
@@ -656,7 +656,7 @@
       "pos": "SF",
       "total": 54.25,
       "avg": 18.08,
-      "owned": 1.2
+      "owned": 1.1
     },
     {
       "name": "Dennis Schroder",
@@ -664,7 +664,7 @@
       "pos": "PG",
       "total": 53.0,
       "avg": 13.25,
-      "owned": 2.7
+      "owned": 2.6
     }
   ],
   "today": null,
@@ -8732,7 +8732,7 @@
       },
       {
         "id": "davion-mitchell",
-        "slot": 12,
+        "slot": 5,
         "elig": [
           0,
           5
@@ -8766,7 +8766,7 @@
       },
       {
         "id": "jared-mccain",
-        "slot": 5,
+        "slot": 12,
         "elig": [
           0,
           1,

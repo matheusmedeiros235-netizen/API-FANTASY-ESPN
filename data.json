@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:59:11.406331+00:00",
+  "updatedAt": "2026-12-21T00:05:06.466892+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -389,7 +389,7 @@
     "2026-12-17": 68.5,
     "2026-12-18": 201.5,
     "2026-12-19": 131.0,
-    "2026-12-20": 0.0
+    "2026-12-20": 116.5
   },
   "table": [
     {
@@ -584,7 +584,7 @@
       "pos": "SG",
       "total": 92.0,
       "avg": 18.4,
-      "owned": 6.1
+      "owned": 5.9
     },
     {
       "name": "Nikola Vucevic",
@@ -592,14 +592,30 @@
       "pos": "C",
       "total": 88.5,
       "avg": 22.12,
-      "owned": 28.9
+      "owned": 29.2
+    },
+    {
+      "name": "Marcus Smart",
+      "team": "HOU",
+      "pos": "SG",
+      "total": 85.25,
+      "avg": 17.05,
+      "owned": 1.1
+    },
+    {
+      "name": "Sam Merrill",
+      "team": "CLE",
+      "pos": "SG",
+      "total": 82.75,
+      "avg": 20.69,
+      "owned": 2.0
     },
     {
       "name": "Noah Clowney",
       "team": "BKN",
       "pos": "PF",
-      "total": 79.5,
-      "avg": 19.88,
+      "total": 77.75,
+      "avg": 15.55,
       "owned": 0.9
     },
     {
@@ -608,7 +624,7 @@
       "pos": "C",
       "total": 75.75,
       "avg": 25.25,
-      "owned": 9.5
+      "owned": 9.6
     },
     {
       "name": "Ajay Mitchell",
@@ -616,15 +632,15 @@
       "pos": "PG",
       "total": 75.5,
       "avg": 25.17,
-      "owned": 40.2
+      "owned": 38.5
     },
     {
-      "name": "Marcus Smart",
-      "team": "HOU",
-      "pos": "SG",
-      "total": 74.5,
-      "avg": 18.62,
-      "owned": 1.1
+      "name": "Isaiah Stewart",
+      "team": "MEM",
+      "pos": "C",
+      "total": 75.0,
+      "avg": 18.75,
+      "owned": 3.4
     },
     {
       "name": "Ronald Holland II",
@@ -632,15 +648,7 @@
       "pos": "SF",
       "total": 70.0,
       "avg": 17.5,
-      "owned": 0.6
-    },
-    {
-      "name": "Sam Merrill",
-      "team": "CLE",
-      "pos": "SG",
-      "total": 66.0,
-      "avg": 22.0,
-      "owned": 2.0
+      "owned": 0.7
     },
     {
       "name": "Collin Sexton",
@@ -657,14 +665,6 @@
       "total": 54.25,
       "avg": 18.08,
       "owned": 1.1
-    },
-    {
-      "name": "Dennis Schroder",
-      "team": "CHA",
-      "pos": "PG",
-      "total": 53.0,
-      "avg": 13.25,
-      "owned": 2.6
     }
   ],
   "today": null,
@@ -12955,6 +12955,34 @@
           "qd": 0,
           "pts": 18
         }
+      },
+      {
+        "id": "espn-2026-12-20-ace-bailey",
+        "date": "2026-12-20",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 4,
+          "fgmi": 1,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 3,
+          "tpmi": 0,
+          "oreb": 2,
+          "reb": 4,
+          "ast": 0,
+          "stl": 0,
+          "blk": 0,
+          "to": 1,
+          "ej": 0,
+          "ff": 0,
+          "pf": 2,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 11
+        }
       }
     ],
     "davion-mitchell": [
@@ -13684,6 +13712,34 @@
           "td": 0,
           "qd": 0,
           "pts": 16
+        }
+      },
+      {
+        "id": "espn-2026-12-20-davion-mitchell",
+        "date": "2026-12-20",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 3,
+          "fgmi": 3,
+          "ftm": 1,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 3,
+          "oreb": 0,
+          "reb": 1,
+          "ast": 5,
+          "stl": 1,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 7
         }
       }
     ],
@@ -15880,6 +15936,34 @@
           "td": 0,
           "qd": 0,
           "pts": 17
+        }
+      },
+      {
+        "id": "espn-2026-12-20-peyton-watson",
+        "date": "2026-12-20",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 4,
+          "fgmi": 2,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 0,
+          "oreb": 0,
+          "reb": 1,
+          "ast": 1,
+          "stl": 0,
+          "blk": 1,
+          "to": 1,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 8
         }
       }
     ],

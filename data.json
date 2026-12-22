@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:30:43.045897+00:00",
+  "updatedAt": "2026-12-22T02:31:00.170832+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -390,7 +390,7 @@
     "2026-12-18": 201.5,
     "2026-12-19": 131.0,
     "2026-12-20": 199.25,
-    "2026-12-21": 0.0
+    "2026-12-21": 168.25
   },
   "table": [
     {
@@ -572,12 +572,28 @@
   ],
   "freeAgents": [
     {
+      "name": "Ryan Kalkbrenner",
+      "team": "CHA",
+      "pos": "C",
+      "total": 135.25,
+      "avg": 27.05,
+      "owned": 2.1
+    },
+    {
+      "name": "Sam Merrill",
+      "team": "CLE",
+      "pos": "SG",
+      "total": 121.0,
+      "avg": 24.2,
+      "owned": 2.1
+    },
+    {
       "name": "Goga Bitadze",
       "team": "ORL",
       "pos": "C",
       "total": 112.0,
       "avg": 28.0,
-      "owned": 1.4
+      "owned": 0.9
     },
     {
       "name": "Mitchell Robinson",
@@ -588,36 +604,52 @@
       "owned": 9.7
     },
     {
-      "name": "Ryan Kalkbrenner",
-      "team": "CHA",
-      "pos": "C",
-      "total": 109.75,
-      "avg": 27.44,
-      "owned": 2.0
+      "name": "Carter Bryant",
+      "team": "SA",
+      "pos": "SF",
+      "total": 101.0,
+      "avg": 20.2,
+      "owned": 1.0
     },
     {
       "name": "Ousmane Dieng",
       "team": "MIL",
       "pos": "SF",
-      "total": 88.75,
-      "avg": 22.19,
+      "total": 94.5,
+      "avg": 18.9,
+      "owned": 1.4
+    },
+    {
+      "name": "Noah Clowney",
+      "team": "BKN",
+      "pos": "PF",
+      "total": 92.75,
+      "avg": 18.55,
+      "owned": 0.9
+    },
+    {
+      "name": "Isaiah Stewart",
+      "team": "MEM",
+      "pos": "C",
+      "total": 91.75,
+      "avg": 18.35,
+      "owned": 3.5
+    },
+    {
+      "name": "Nikola Jovic",
+      "team": "MIA",
+      "pos": "PF",
+      "total": 82.75,
+      "avg": 16.55,
       "owned": 1.2
     },
     {
-      "name": "Sam Merrill",
-      "team": "CLE",
-      "pos": "SG",
-      "total": 79.0,
-      "avg": 19.75,
-      "owned": 2.0
-    },
-    {
-      "name": "Buddy Hield",
-      "team": "CHI",
-      "pos": "SG",
-      "total": 78.5,
-      "avg": 19.62,
-      "owned": 5.8
+      "name": "Christian Anderson",
+      "team": "CHA",
+      "pos": "PG",
+      "total": 82.5,
+      "avg": 16.5,
+      "owned": 0.8
     },
     {
       "name": "Brandon Williams",
@@ -625,47 +657,15 @@
       "pos": "PG",
       "total": 77.75,
       "avg": 19.44,
-      "owned": 0.8
+      "owned": 0.9
     },
     {
-      "name": "Isaiah Stewart",
-      "team": "MEM",
-      "pos": "C",
-      "total": 75.0,
-      "avg": 18.75,
-      "owned": 3.5
-    },
-    {
-      "name": "Luguentz Dort",
-      "team": "ATL",
+      "name": "Buddy Hield",
+      "team": "CHI",
       "pos": "SG",
-      "total": 73.5,
-      "avg": 18.38,
-      "owned": 3.8
-    },
-    {
-      "name": "Christian Anderson",
-      "team": "CHA",
-      "pos": "PG",
-      "total": 72.25,
-      "avg": 18.06,
-      "owned": 0.8
-    },
-    {
-      "name": "Nikola Jovic",
-      "team": "MIA",
-      "pos": "PF",
-      "total": 66.0,
-      "avg": 16.5,
-      "owned": 1.1
-    },
-    {
-      "name": "Marcus Smart",
-      "team": "HOU",
-      "pos": "SG",
-      "total": 64.0,
-      "avg": 16.0,
-      "owned": 1.1
+      "total": 75.5,
+      "avg": 15.1,
+      "owned": 5.7
     }
   ],
   "today": null,
@@ -8858,7 +8858,7 @@
       },
       {
         "id": "peyton-watson",
-        "slot": 3,
+        "slot": 12,
         "elig": [
           2,
           3,
@@ -8919,7 +8919,7 @@
       },
       {
         "id": "dean-wade",
-        "slot": 12,
+        "slot": 3,
         "elig": [
           3,
           10
@@ -10824,6 +10824,34 @@
           "td": 0,
           "qd": 0,
           "pts": 24
+        }
+      },
+      {
+        "id": "espn-2026-12-21-julian-champagnie",
+        "date": "2026-12-21",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 1,
+          "fgmi": 8,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 7,
+          "oreb": 2,
+          "reb": 5,
+          "ast": 3,
+          "stl": 0,
+          "blk": 0,
+          "to": 1,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 2
         }
       }
     ],
@@ -13907,6 +13935,34 @@
           "ej": 0,
           "ff": 0,
           "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 9
+        }
+      },
+      {
+        "id": "espn-2026-12-21-davion-mitchell",
+        "date": "2026-12-21",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 4,
+          "fgmi": 3,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 1,
+          "tpmi": 1,
+          "oreb": 0,
+          "reb": 1,
+          "ast": 7,
+          "stl": 0,
+          "blk": 0,
+          "to": 4,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
           "tf": 0,
           "dd": 0,
           "td": 0,
@@ -19133,6 +19189,34 @@
           "qd": 0,
           "pts": 3
         }
+      },
+      {
+        "id": "espn-2026-12-21-dean-wade",
+        "date": "2026-12-21",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 2,
+          "fgmi": 1,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 2,
+          "tpmi": 1,
+          "oreb": 1,
+          "reb": 1,
+          "ast": 1,
+          "stl": 1,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 6
+        }
       }
     ],
     "derrick-jones-jr": [
@@ -19679,6 +19763,34 @@
           "qd": 0,
           "pts": 2
         }
+      },
+      {
+        "id": "espn-2026-12-21-anfernee-simons",
+        "date": "2026-12-21",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 2,
+          "fgmi": 6,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 1,
+          "tpmi": 3,
+          "oreb": 0,
+          "reb": 0,
+          "ast": 0,
+          "stl": 1,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 5
+        }
       }
     ],
     "rudy-gobert": [
@@ -19708,6 +19820,34 @@
           "td": 0,
           "qd": 0,
           "pts": 13
+        }
+      },
+      {
+        "id": "espn-2026-12-21-rudy-gobert",
+        "date": "2026-12-21",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 3,
+          "fgmi": 4,
+          "ftm": 3,
+          "ftmi": 1,
+          "tpm": 0,
+          "tpmi": 0,
+          "oreb": 5,
+          "reb": 10,
+          "ast": 5,
+          "stl": 0,
+          "blk": 0,
+          "to": 1,
+          "ej": 0,
+          "ff": 0,
+          "pf": 2,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 9
         }
       }
     ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:35:20.923183+00:00",
+  "updatedAt": "2026-12-23T20:23:09.756617+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -579,15 +579,7 @@
       "pos": "C",
       "total": 108.0,
       "avg": 27.0,
-      "owned": 31.5
-    },
-    {
-      "name": "Carter Bryant",
-      "team": "SA",
-      "pos": "SF",
-      "total": 98.75,
-      "avg": 24.69,
-      "owned": 1.3
+      "owned": 31.6
     },
     {
       "name": "Ousmane Dieng",
@@ -603,7 +595,7 @@
       "pos": "PF",
       "total": 75.75,
       "avg": 18.94,
-      "owned": 6.2
+      "owned": 6.1
     },
     {
       "name": "Gary Trent Jr.",
@@ -643,7 +635,7 @@
       "pos": "SF",
       "total": 67.75,
       "avg": 16.94,
-      "owned": 2.0
+      "owned": 1.9
     },
     {
       "name": "Buddy Hield",
@@ -651,7 +643,7 @@
       "pos": "SG",
       "total": 67.25,
       "avg": 16.81,
-      "owned": 4.8
+      "owned": 4.7
     },
     {
       "name": "Marcus Smart",
@@ -668,6 +660,14 @@
       "total": 64.0,
       "avg": 16.0,
       "owned": 16.6
+    },
+    {
+      "name": "Brandon Williams",
+      "team": "GS",
+      "pos": "PG",
+      "total": 64.0,
+      "avg": 16.0,
+      "owned": 1.8
     }
   ],
   "today": null,

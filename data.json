@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:23:09.756617+00:00",
+  "updatedAt": "2026-12-24T01:03:58.393964+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -392,7 +392,7 @@
     "2026-12-20": 199.25,
     "2026-12-21": 233.0,
     "2026-12-22": 65.5,
-    "2026-12-23": 0.0
+    "2026-12-23": 39.5
   },
   "table": [
     {
@@ -577,9 +577,17 @@
       "name": "Nikola Vucevic",
       "team": "ORL",
       "pos": "C",
-      "total": 108.0,
-      "avg": 27.0,
+      "total": 131.5,
+      "avg": 26.3,
       "owned": 31.6
+    },
+    {
+      "name": "Luguentz Dort",
+      "team": "ATL",
+      "pos": "SG",
+      "total": 92.75,
+      "avg": 23.19,
+      "owned": 3.0
     },
     {
       "name": "Ousmane Dieng",
@@ -590,12 +598,28 @@
       "owned": 1.3
     },
     {
+      "name": "Corey Kispert",
+      "team": "ATL",
+      "pos": "SF",
+      "total": 91.25,
+      "avg": 22.81,
+      "owned": 0.9
+    },
+    {
       "name": "Danny Wolf",
       "team": "BKN",
       "pos": "PF",
-      "total": 75.75,
-      "avg": 18.94,
+      "total": 81.25,
+      "avg": 16.25,
       "owned": 6.1
+    },
+    {
+      "name": "Marcus Smart",
+      "team": "HOU",
+      "pos": "SG",
+      "total": 74.75,
+      "avg": 18.69,
+      "owned": 1.0
     },
     {
       "name": "Gary Trent Jr.",
@@ -603,7 +627,15 @@
       "pos": "SG",
       "total": 74.75,
       "avg": 18.69,
-      "owned": 1.0
+      "owned": 0.9
+    },
+    {
+      "name": "Robert Williams III",
+      "team": "POR",
+      "pos": "C",
+      "total": 74.25,
+      "avg": 18.56,
+      "owned": 2.7
     },
     {
       "name": "Isaiah Stewart",
@@ -614,60 +646,28 @@
       "owned": 3.4
     },
     {
-      "name": "Robert Williams III",
-      "team": "POR",
-      "pos": "C",
-      "total": 72.25,
-      "avg": 24.08,
-      "owned": 2.8
-    },
-    {
-      "name": "Corey Kispert",
-      "team": "ATL",
-      "pos": "SF",
-      "total": 69.0,
-      "avg": 23.0,
-      "owned": 0.9
-    },
-    {
       "name": "Isaac Okoro",
       "team": "CHI",
       "pos": "SF",
-      "total": 67.75,
-      "avg": 16.94,
+      "total": 73.25,
+      "avg": 14.65,
       "owned": 1.9
+    },
+    {
+      "name": "Bilal Coulibaly",
+      "team": "WAS",
+      "pos": "SF",
+      "total": 71.5,
+      "avg": 14.3,
+      "owned": 2.8
     },
     {
       "name": "Buddy Hield",
       "team": "CHI",
       "pos": "SG",
-      "total": 67.25,
-      "avg": 16.81,
+      "total": 69.75,
+      "avg": 13.95,
       "owned": 4.7
-    },
-    {
-      "name": "Marcus Smart",
-      "team": "HOU",
-      "pos": "SG",
-      "total": 66.25,
-      "avg": 22.08,
-      "owned": 1.0
-    },
-    {
-      "name": "Collin Sexton",
-      "team": "LAL",
-      "pos": "SG",
-      "total": 64.0,
-      "avg": 16.0,
-      "owned": 16.6
-    },
-    {
-      "name": "Brandon Williams",
-      "team": "GS",
-      "pos": "PG",
-      "total": 64.0,
-      "avg": 16.0,
-      "owned": 1.8
     }
   ],
   "today": null,
@@ -11141,6 +11141,34 @@
           "qd": 0,
           "pts": 8
         }
+      },
+      {
+        "id": "espn-2026-12-23-julian-champagnie",
+        "date": "2026-12-23",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 0,
+          "fgmi": 1,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 1,
+          "oreb": 0,
+          "reb": 2,
+          "ast": 1,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 0
+        }
       }
     ],
     "cooper-flagg": [
@@ -13499,6 +13527,34 @@
           "qd": 0,
           "pts": 24
         }
+      },
+      {
+        "id": "espn-2026-12-23-ace-bailey",
+        "date": "2026-12-23",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 0,
+          "fgmi": 3,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 2,
+          "oreb": 0,
+          "reb": 2,
+          "ast": 0,
+          "stl": 1,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 0
+        }
       }
     ],
     "davion-mitchell": [
@@ -14284,6 +14340,34 @@
           "td": 0,
           "qd": 0,
           "pts": 14
+        }
+      },
+      {
+        "id": "espn-2026-12-23-davion-mitchell",
+        "date": "2026-12-23",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 1,
+          "fgmi": 1,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 1,
+          "oreb": 0,
+          "reb": 0,
+          "ast": 3,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 2
         }
       }
     ],
@@ -16508,6 +16592,34 @@
           "td": 0,
           "qd": 0,
           "pts": 16
+        }
+      },
+      {
+        "id": "espn-2026-12-23-peyton-watson",
+        "date": "2026-12-23",
+        "opp": "",
+        "notStarted": true,
+        "stats": {
+          "fgm": 3,
+          "fgmi": 2,
+          "ftm": 2,
+          "ftmi": 0,
+          "tpm": 1,
+          "tpmi": 1,
+          "oreb": 2,
+          "reb": 2,
+          "ast": 2,
+          "stl": 2,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 9
         }
       }
     ],
@@ -19616,6 +19728,34 @@
           "td": 0,
           "qd": 0,
           "pts": 6
+        }
+      },
+      {
+        "id": "espn-2026-12-23-dean-wade",
+        "date": "2026-12-23",
+        "opp": "",
+        "notStarted": true,
+        "stats": {
+          "fgm": 0,
+          "fgmi": 1,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 1,
+          "oreb": 0,
+          "reb": 2,
+          "ast": 1,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 0
         }
       }
     ],

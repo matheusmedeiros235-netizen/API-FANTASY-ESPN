@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:35:28.742138+00:00",
+  "updatedAt": "2026-12-24T20:26:19.117730+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -580,7 +580,7 @@
       "pos": "SG",
       "total": 111.0,
       "avg": 27.75,
-      "owned": 3.2
+      "owned": 3.3
     },
     {
       "name": "Robert Williams III",
@@ -644,7 +644,7 @@
       "pos": "SG",
       "total": 71.5,
       "avg": 23.83,
-      "owned": 1.0
+      "owned": 1.1
     },
     {
       "name": "Danny Wolf",
@@ -652,7 +652,7 @@
       "pos": "PF",
       "total": 70.25,
       "avg": 17.56,
-      "owned": 5.9
+      "owned": 5.8
     },
     {
       "name": "Scotty Pippen Jr.",

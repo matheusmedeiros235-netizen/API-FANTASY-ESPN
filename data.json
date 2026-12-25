@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:00:11.368790+00:00",
+  "updatedAt": "2026-12-25T14:28:22.673656+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -393,7 +393,8 @@
     "2026-12-21": 233.0,
     "2026-12-22": 65.5,
     "2026-12-23": 140.25,
-    "2026-12-24": 0.0
+    "2026-12-24": 0.0,
+    "2026-12-25": 0.0
   },
   "table": [
     {
@@ -578,25 +579,9 @@
       "name": "Luguentz Dort",
       "team": "ATL",
       "pos": "SG",
-      "total": 111.0,
-      "avg": 27.75,
-      "owned": 3.3
-    },
-    {
-      "name": "Robert Williams III",
-      "team": "POR",
-      "pos": "C",
-      "total": 91.75,
-      "avg": 22.94,
-      "owned": 2.7
-    },
-    {
-      "name": "Corey Kispert",
-      "team": "ATL",
-      "pos": "SF",
-      "total": 86.75,
-      "avg": 21.69,
-      "owned": 0.9
+      "total": 86.0,
+      "avg": 28.67,
+      "owned": 3.4
     },
     {
       "name": "Jordan Goodwin",
@@ -652,7 +637,15 @@
       "pos": "PF",
       "total": 70.25,
       "avg": 17.56,
-      "owned": 5.8
+      "owned": 5.7
+    },
+    {
+      "name": "Robert Williams III",
+      "team": "POR",
+      "pos": "C",
+      "total": 65.75,
+      "avg": 21.92,
+      "owned": 2.7
     },
     {
       "name": "Scotty Pippen Jr.",
@@ -663,12 +656,20 @@
       "owned": 6.7
     },
     {
-      "name": "Collin Sexton",
-      "team": "LAL",
-      "pos": "SG",
+      "name": "Corey Kispert",
+      "team": "ATL",
+      "pos": "SF",
       "total": 62.5,
-      "avg": 15.62,
-      "owned": 16.6
+      "avg": 20.83,
+      "owned": 0.9
+    },
+    {
+      "name": "Nikola Jovic",
+      "team": "MIA",
+      "pos": "PF",
+      "total": 62.25,
+      "avg": 15.56,
+      "owned": 1.2
     }
   ],
   "today": null,
@@ -9388,6 +9389,149 @@
       {
         "id": "rudy-gobert",
         "slot": 12,
+        "elig": [
+          4,
+          10
+        ]
+      },
+      {
+        "id": "anfernee-simons",
+        "slot": 12,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      }
+    ],
+    "2026-12-25": [
+      {
+        "id": "cooper-flagg",
+        "slot": 12,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "darryn-peterson",
+        "slot": 13,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "brandin-podziemski",
+        "slot": 0,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "peyton-watson",
+        "slot": 12,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "ace-bailey",
+        "slot": 12,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "davion-mitchell",
+        "slot": 5,
+        "elig": [
+          0,
+          5
+        ]
+      },
+      {
+        "id": "julian-champagnie",
+        "slot": 2,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "jalen-smith",
+        "slot": 12,
+        "elig": [
+          3,
+          4,
+          10
+        ]
+      },
+      {
+        "id": "aday-mara",
+        "slot": 4,
+        "elig": [
+          4,
+          10
+        ]
+      },
+      {
+        "id": "jared-mccain",
+        "slot": 1,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "dean-wade",
+        "slot": 12,
+        "elig": [
+          3,
+          10
+        ]
+      },
+      {
+        "id": "derrick-jones-jr",
+        "slot": 3,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "andrew-nembhard",
+        "slot": 12,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "scottie-barnes",
+        "slot": 13,
+        "elig": [
+          1,
+          2,
+          5,
+          10
+        ]
+      },
+      {
+        "id": "rudy-gobert",
+        "slot": 10,
         "elig": [
           4,
           10

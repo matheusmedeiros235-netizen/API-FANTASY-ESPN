@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:22:05.700267+00:00",
+  "updatedAt": "2026-12-26T00:48:30.442239+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -394,7 +394,7 @@
     "2026-12-22": 65.5,
     "2026-12-23": 140.25,
     "2026-12-24": 0.0,
-    "2026-12-25": 0.0
+    "2026-12-25": 51.75
   },
   "table": [
     {
@@ -576,12 +576,12 @@
   ],
   "freeAgents": [
     {
-      "name": "Luguentz Dort",
-      "team": "ATL",
-      "pos": "SG",
-      "total": 86.0,
-      "avg": 28.67,
-      "owned": 3.6
+      "name": "Baba Miller",
+      "team": "LAC",
+      "pos": "PF",
+      "total": 86.25,
+      "avg": 21.56,
+      "owned": 0.6
     },
     {
       "name": "Jordan Goodwin",
@@ -598,14 +598,6 @@
       "total": 73.25,
       "avg": 18.31,
       "owned": 3.4
-    },
-    {
-      "name": "Dennis Schroder",
-      "team": "CHA",
-      "pos": "PG",
-      "total": 73.25,
-      "avg": 18.31,
-      "owned": 2.6
     },
     {
       "name": "Bilal Coulibaly",
@@ -632,20 +624,20 @@
       "owned": 1.1
     },
     {
+      "name": "Nikola Jovic",
+      "team": "MIA",
+      "pos": "PF",
+      "total": 69.5,
+      "avg": 13.9,
+      "owned": 1.2
+    },
+    {
       "name": "Robert Williams III",
       "team": "POR",
       "pos": "C",
       "total": 65.75,
       "avg": 21.92,
       "owned": 2.7
-    },
-    {
-      "name": "Scotty Pippen Jr.",
-      "team": "MEM",
-      "pos": "PG",
-      "total": 64.25,
-      "avg": 16.06,
-      "owned": 6.7
     },
     {
       "name": "Corey Kispert",
@@ -656,20 +648,28 @@
       "owned": 0.9
     },
     {
-      "name": "Nikola Jovic",
-      "team": "MIA",
-      "pos": "PF",
-      "total": 61.5,
-      "avg": 12.3,
-      "owned": 1.2
-    },
-    {
       "name": "Gary Trent Jr.",
       "team": "MIL",
       "pos": "SG",
       "total": 60.0,
       "avg": 20.0,
       "owned": 0.7
+    },
+    {
+      "name": "Matisse Thybulle",
+      "team": "LAL",
+      "pos": "SF",
+      "total": 58.75,
+      "avg": 14.69,
+      "owned": 4.9
+    },
+    {
+      "name": "Isaac Okoro",
+      "team": "CHI",
+      "pos": "SF",
+      "total": 58.5,
+      "avg": 14.62,
+      "owned": 1.6
     }
   ],
   "today": null,
@@ -14720,26 +14720,26 @@
         "opp": "",
         "notStarted": false,
         "stats": {
-          "fgm": 0,
-          "fgmi": 2,
-          "ftm": 0,
-          "ftmi": 0,
-          "tpm": 0,
-          "tpmi": 0,
+          "fgm": 1,
+          "fgmi": 4,
+          "ftm": 1,
+          "ftmi": 1,
+          "tpm": 1,
+          "tpmi": 2,
           "oreb": 1,
-          "reb": 2,
-          "ast": 0,
+          "reb": 3,
+          "ast": 2,
           "stl": 0,
           "blk": 0,
-          "to": 0,
+          "to": 1,
           "ej": 0,
           "ff": 0,
-          "pf": 2,
+          "pf": 3,
           "tf": 0,
           "dd": 0,
           "td": 0,
           "qd": 0,
-          "pts": 0
+          "pts": 4
         }
       }
     ],
@@ -20213,6 +20213,34 @@
           "qd": 0,
           "pts": 6
         }
+      },
+      {
+        "id": "espn-2026-12-25-dean-wade",
+        "date": "2026-12-25",
+        "opp": "",
+        "notStarted": true,
+        "stats": {
+          "fgm": 2,
+          "fgmi": 1,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 1,
+          "tpmi": 1,
+          "oreb": 0,
+          "reb": 4,
+          "ast": 3,
+          "stl": 0,
+          "blk": 1,
+          "to": 1,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 5
+        }
       }
     ],
     "derrick-jones-jr": [
@@ -20926,6 +20954,34 @@
           "td": 0,
           "qd": 0,
           "pts": 12
+        }
+      },
+      {
+        "id": "espn-2026-12-25-anfernee-simons",
+        "date": "2026-12-25",
+        "opp": "",
+        "notStarted": true,
+        "stats": {
+          "fgm": 3,
+          "fgmi": 2,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 3,
+          "tpmi": 2,
+          "oreb": 0,
+          "reb": 1,
+          "ast": 4,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 9
         }
       }
     ],

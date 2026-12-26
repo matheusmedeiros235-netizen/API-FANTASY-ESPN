@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:55:46.248174+00:00",
+  "updatedAt": "2026-12-26T19:14:48.245296+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -582,14 +582,14 @@
       "pos": "PG",
       "total": 86.5,
       "avg": 21.62,
-      "owned": 1.5
+      "owned": 1.4
     },
     {
       "name": "Robert Williams III",
       "team": "POR",
       "pos": "C",
-      "total": 65.75,
-      "avg": 21.92,
+      "total": 73.25,
+      "avg": 18.31,
       "owned": 2.7
     },
     {
@@ -622,7 +622,7 @@
       "pos": "SF",
       "total": 63.0,
       "avg": 15.75,
-      "owned": 2.0
+      "owned": 1.9
     },
     {
       "name": "Kris Murray",
@@ -662,7 +662,7 @@
       "pos": "SF",
       "total": 53.75,
       "avg": 17.92,
-      "owned": 4.8
+      "owned": 4.7
     },
     {
       "name": "Jose Alvarado",

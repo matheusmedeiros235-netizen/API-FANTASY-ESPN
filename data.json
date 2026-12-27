@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:17:54.421135+00:00",
+  "updatedAt": "2026-12-27T14:09:56.683140+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -395,7 +395,8 @@
     "2026-12-23": 140.25,
     "2026-12-24": 0.0,
     "2026-12-25": 82.75,
-    "2026-12-26": 2.5
+    "2026-12-26": 146.5,
+    "2026-12-27": 0.0
   },
   "table": [
     {
@@ -405,8 +406,8 @@
       "w": 8,
       "l": 1,
       "t": 0,
-      "pf": 10568.5,
-      "pa": 8289.75,
+      "pf": 10773.0,
+      "pa": 8317.5,
       "me": false
     },
     {
@@ -416,8 +417,8 @@
       "w": 7,
       "l": 2,
       "t": 0,
-      "pf": 9539.25,
-      "pa": 8063.75,
+      "pf": 9677.25,
+      "pa": 8272.25,
       "me": false
     },
     {
@@ -427,8 +428,8 @@
       "w": 7,
       "l": 2,
       "t": 0,
-      "pf": 9224.0,
-      "pa": 8485.0,
+      "pf": 9420.0,
+      "pa": 8678.25,
       "me": false
     },
     {
@@ -438,8 +439,8 @@
       "w": 6,
       "l": 3,
       "t": 0,
-      "pf": 9532.0,
-      "pa": 9158.75,
+      "pf": 9725.25,
+      "pa": 9354.75,
       "me": false
     },
     {
@@ -449,8 +450,8 @@
       "w": 6,
       "l": 3,
       "t": 0,
-      "pf": 9356.25,
-      "pa": 9058.75,
+      "pf": 9521.25,
+      "pa": 9223.5,
       "me": false
     },
     {
@@ -460,8 +461,8 @@
       "w": 5,
       "l": 4,
       "t": 0,
-      "pf": 10355.0,
-      "pa": 8417.75,
+      "pf": 10490.75,
+      "pa": 8564.25,
       "me": true
     },
     {
@@ -471,8 +472,8 @@
       "w": 5,
       "l": 4,
       "t": 0,
-      "pf": 9513.75,
-      "pa": 9036.0,
+      "pf": 9722.25,
+      "pa": 9174.0,
       "me": false
     },
     {
@@ -482,8 +483,8 @@
       "w": 5,
       "l": 4,
       "t": 0,
-      "pf": 9419.0,
-      "pa": 9222.75,
+      "pf": 9590.75,
+      "pa": 9408.25,
       "me": false
     },
     {
@@ -493,19 +494,8 @@
       "w": 5,
       "l": 4,
       "t": 0,
-      "pf": 8471.25,
-      "pa": 8841.0,
-      "me": false
-    },
-    {
-      "id": 3,
-      "name": "Mavericks Dallas Kings",
-      "owner": "Jesuel David",
-      "w": 3,
-      "l": 6,
-      "t": 0,
-      "pf": 8932.5,
-      "pa": 9530.25,
+      "pf": 8656.75,
+      "pa": 9012.75,
       "me": false
     },
     {
@@ -515,8 +505,19 @@
       "w": 3,
       "l": 6,
       "t": 0,
-      "pf": 8906.5,
-      "pa": 9092.25,
+      "pf": 9112.25,
+      "pa": 9196.75,
+      "me": false
+    },
+    {
+      "id": 3,
+      "name": "Mavericks Dallas Kings",
+      "owner": "Jesuel David",
+      "w": 3,
+      "l": 6,
+      "t": 0,
+      "pf": 9097.25,
+      "pa": 9695.25,
       "me": false
     },
     {
@@ -526,8 +527,8 @@
       "w": 3,
       "l": 6,
       "t": 0,
-      "pf": 8560.5,
-      "pa": 9799.25,
+      "pf": 8707.0,
+      "pa": 9935.0,
       "me": false
     },
     {
@@ -537,8 +538,8 @@
       "w": 3,
       "l": 6,
       "t": 0,
-      "pf": 8137.75,
-      "pa": 8193.5,
+      "pf": 8359.5,
+      "pa": 8269.5,
       "me": false
     },
     {
@@ -548,8 +549,8 @@
       "w": 3,
       "l": 6,
       "t": 0,
-      "pf": 7731.75,
-      "pa": 9090.0,
+      "pf": 7807.75,
+      "pa": 9311.75,
       "me": false
     },
     {
@@ -559,8 +560,8 @@
       "w": 2,
       "l": 7,
       "t": 0,
-      "pf": 7263.75,
-      "pa": 8870.0,
+      "pf": 7368.25,
+      "pa": 9075.75,
       "me": false
     },
     {
@@ -570,19 +571,27 @@
       "w": 1,
       "l": 8,
       "t": 0,
-      "pf": 6360.5,
-      "pa": 8723.5,
+      "pf": 6388.25,
+      "pa": 8928.0,
       "me": false
     }
   ],
   "freeAgents": [
     {
-      "name": "Robert Williams III",
-      "team": "POR",
-      "pos": "C",
-      "total": 89.0,
-      "avg": 22.25,
-      "owned": 2.7
+      "name": "Will Riley",
+      "team": "WAS",
+      "pos": "SF",
+      "total": 96.25,
+      "avg": 24.06,
+      "owned": 0.8
+    },
+    {
+      "name": "Jordan Goodwin",
+      "team": "PHX",
+      "pos": "PG",
+      "total": 91.0,
+      "avg": 22.75,
+      "owned": 1.8
     },
     {
       "name": "Brandon Williams",
@@ -593,20 +602,28 @@
       "owned": 1.3
     },
     {
+      "name": "Gradey Dick",
+      "team": "LAC",
+      "pos": "SG",
+      "total": 71.25,
+      "avg": 17.81,
+      "owned": 1.1
+    },
+    {
+      "name": "Kris Murray",
+      "team": "MEM",
+      "pos": "PF",
+      "total": 71.0,
+      "avg": 17.75,
+      "owned": 1.2
+    },
+    {
       "name": "Julian Strawther",
       "team": "DEN",
       "pos": "SF",
-      "total": 64.75,
-      "avg": 16.19,
-      "owned": 1.3
-    },
-    {
-      "name": "Jordan Goodwin",
-      "team": "PHX",
-      "pos": "PG",
-      "total": 64.25,
-      "avg": 21.42,
-      "owned": 1.8
+      "total": 68.0,
+      "avg": 22.67,
+      "owned": 1.4
     },
     {
       "name": "Ousmane Dieng",
@@ -614,31 +631,15 @@
       "pos": "SF",
       "total": 63.25,
       "avg": 21.08,
-      "owned": 1.1
+      "owned": 1.0
     },
     {
-      "name": "Ziaire Williams",
-      "team": "LAL",
+      "name": "Bilal Coulibaly",
+      "team": "WAS",
       "pos": "SF",
-      "total": 63.0,
-      "avg": 15.75,
-      "owned": 1.9
-    },
-    {
-      "name": "Kris Murray",
-      "team": "MEM",
-      "pos": "PF",
-      "total": 61.75,
-      "avg": 20.58,
-      "owned": 1.2
-    },
-    {
-      "name": "Marvin Bagley III",
-      "team": "DEN",
-      "pos": "PF",
       "total": 59.75,
       "avg": 14.94,
-      "owned": 0.6
+      "owned": 2.9
     },
     {
       "name": "Nikola Jovic",
@@ -649,11 +650,19 @@
       "owned": 1.1
     },
     {
-      "name": "Gradey Dick",
-      "team": "LAC",
+      "name": "Jaylen Wells",
+      "team": "MEM",
+      "pos": "SF",
+      "total": 55.75,
+      "avg": 13.94,
+      "owned": 5.5
+    },
+    {
+      "name": "Max Christie",
+      "team": "DAL",
       "pos": "SG",
-      "total": 54.0,
-      "avg": 18.0,
+      "total": 55.25,
+      "avg": 18.42,
       "owned": 1.1
     },
     {
@@ -662,15 +671,7 @@
       "pos": "SF",
       "total": 53.75,
       "avg": 17.92,
-      "owned": 4.7
-    },
-    {
-      "name": "Jose Alvarado",
-      "team": "NY",
-      "pos": "PG",
-      "total": 49.75,
-      "avg": 16.58,
-      "owned": 1.0
+      "owned": 4.8
     }
   ],
   "today": null,
@@ -9690,6 +9691,149 @@
           5
         ]
       }
+    ],
+    "2026-12-27": [
+      {
+        "id": "cooper-flagg",
+        "slot": 12,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "darryn-peterson",
+        "slot": 13,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "brandin-podziemski",
+        "slot": 5,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "peyton-watson",
+        "slot": 3,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "ace-bailey",
+        "slot": 2,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "davion-mitchell",
+        "slot": 12,
+        "elig": [
+          0,
+          5
+        ]
+      },
+      {
+        "id": "julian-champagnie",
+        "slot": 12,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "jalen-smith",
+        "slot": 12,
+        "elig": [
+          3,
+          4,
+          10
+        ]
+      },
+      {
+        "id": "aday-mara",
+        "slot": 4,
+        "elig": [
+          4,
+          10
+        ]
+      },
+      {
+        "id": "jared-mccain",
+        "slot": 1,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "dean-wade",
+        "slot": 12,
+        "elig": [
+          3,
+          10
+        ]
+      },
+      {
+        "id": "derrick-jones-jr",
+        "slot": 12,
+        "elig": [
+          2,
+          3,
+          10
+        ]
+      },
+      {
+        "id": "andrew-nembhard",
+        "slot": 0,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "id": "scottie-barnes",
+        "slot": 13,
+        "elig": [
+          1,
+          2,
+          5,
+          10
+        ]
+      },
+      {
+        "id": "rudy-gobert",
+        "slot": 10,
+        "elig": [
+          4,
+          10
+        ]
+      },
+      {
+        "id": "anfernee-simons",
+        "slot": 12,
+        "elig": [
+          0,
+          1,
+          5
+        ]
+      }
     ]
   },
   "gamesData": {
@@ -11586,8 +11730,8 @@
           "ftmi": 1,
           "tpm": 2,
           "tpmi": 3,
-          "oreb": 1,
-          "reb": 7,
+          "oreb": 0,
+          "reb": 6,
           "ast": 2,
           "stl": 2,
           "blk": 0,
@@ -12414,6 +12558,34 @@
           "td": 0,
           "qd": 0,
           "pts": 39
+        }
+      },
+      {
+        "id": "espn-2026-12-26-cooper-flagg",
+        "date": "2026-12-26",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 13,
+          "fgmi": 10,
+          "ftm": 15,
+          "ftmi": 1,
+          "tpm": 0,
+          "tpmi": 4,
+          "oreb": 0,
+          "reb": 7,
+          "ast": 15,
+          "stl": 1,
+          "blk": 1,
+          "to": 6,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 1,
+          "td": 0,
+          "qd": 0,
+          "pts": 41
         }
       }
     ],
@@ -14057,14 +14229,14 @@
           "tpm": 1,
           "tpmi": 6,
           "oreb": 6,
-          "reb": 8,
+          "reb": 9,
           "ast": 2,
           "stl": 1,
           "blk": 1,
           "to": 2,
           "ej": 0,
           "ff": 0,
-          "pf": 1,
+          "pf": 2,
           "tf": 0,
           "dd": 0,
           "td": 0,
@@ -21162,8 +21334,8 @@
         "stats": {
           "fgm": 4,
           "fgmi": 12,
-          "ftm": 0,
-          "ftmi": 0,
+          "ftm": 1,
+          "ftmi": 1,
           "tpm": 1,
           "tpmi": 6,
           "oreb": 1,
@@ -21179,7 +21351,7 @@
           "dd": 0,
           "td": 0,
           "qd": 0,
-          "pts": 9
+          "pts": 10
         }
       }
     ],

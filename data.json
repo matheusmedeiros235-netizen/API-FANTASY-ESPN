@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:09:56.683140+00:00",
+  "updatedAt": "2026-12-27T19:22:17.928807+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -578,20 +578,12 @@
   ],
   "freeAgents": [
     {
-      "name": "Will Riley",
-      "team": "WAS",
+      "name": "Carter Bryant",
+      "team": "SA",
       "pos": "SF",
-      "total": 96.25,
-      "avg": 24.06,
-      "owned": 0.8
-    },
-    {
-      "name": "Jordan Goodwin",
-      "team": "PHX",
-      "pos": "PG",
-      "total": 91.0,
-      "avg": 22.75,
-      "owned": 1.8
+      "total": 90.25,
+      "avg": 22.56,
+      "owned": 1.2
     },
     {
       "name": "Brandon Williams",
@@ -623,7 +615,7 @@
       "pos": "SF",
       "total": 68.0,
       "avg": 22.67,
-      "owned": 1.4
+      "owned": 1.6
     },
     {
       "name": "Ousmane Dieng",
@@ -672,6 +664,14 @@
       "total": 53.75,
       "avg": 17.92,
       "owned": 4.8
+    },
+    {
+      "name": "Jose Alvarado",
+      "team": "NY",
+      "pos": "PG",
+      "total": 49.75,
+      "avg": 16.58,
+      "owned": 1.0
     }
   ],
   "today": null,

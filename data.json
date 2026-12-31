@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:59:46.297742+00:00",
+  "updatedAt": "2026-12-31T01:34:23.915362+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -399,7 +399,7 @@
     "2026-12-27": 126.0,
     "2026-12-28": 50.25,
     "2026-12-29": 224.25,
-    "2026-12-30": 0.0
+    "2026-12-30": 19.25
   },
   "table": [
     {
@@ -586,7 +586,7 @@
       "pos": "SF",
       "total": 98.5,
       "avg": 24.62,
-      "owned": 2.6
+      "owned": 2.5
     },
     {
       "name": "Dominick Barlow",
@@ -594,7 +594,7 @@
       "pos": "PF",
       "total": 93.25,
       "avg": 23.31,
-      "owned": 3.8
+      "owned": 4.8
     },
     {
       "name": "Baba Miller",
@@ -602,7 +602,15 @@
       "pos": "PF",
       "total": 87.5,
       "avg": 29.17,
-      "owned": 1.6
+      "owned": 1.7
+    },
+    {
+      "name": "Ronald Holland II",
+      "team": "DET",
+      "pos": "SF",
+      "total": 72.25,
+      "avg": 18.06,
+      "owned": 1.1
     },
     {
       "name": "Carter Bryant",
@@ -618,7 +626,7 @@
       "pos": "C",
       "total": 68.75,
       "avg": 22.92,
-      "owned": 2.7
+      "owned": 2.6
     },
     {
       "name": "Matisse Thybulle",
@@ -626,7 +634,15 @@
       "pos": "SF",
       "total": 68.5,
       "avg": 17.12,
-      "owned": 4.8
+      "owned": 4.7
+    },
+    {
+      "name": "Jordan Walsh",
+      "team": "BOS",
+      "pos": "SF",
+      "total": 68.25,
+      "avg": 17.06,
+      "owned": 0.8
     },
     {
       "name": "Kasparas Jakucionis",
@@ -635,22 +651,6 @@
       "total": 66.25,
       "avg": 33.12,
       "owned": 1.4
-    },
-    {
-      "name": "Ronald Holland II",
-      "team": "DET",
-      "pos": "SF",
-      "total": 65.75,
-      "avg": 21.92,
-      "owned": 1.0
-    },
-    {
-      "name": "Jordan Walsh",
-      "team": "BOS",
-      "pos": "SF",
-      "total": 64.25,
-      "avg": 21.42,
-      "owned": 0.8
     },
     {
       "name": "Gradey Dick",

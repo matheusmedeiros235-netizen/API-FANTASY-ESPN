@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:00:31.177012+00:00",
+  "updatedAt": "2027-01-01T01:46:01.000908+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -407,7 +407,7 @@
     "2026-12-28": 50.25,
     "2026-12-29": 224.25,
     "2026-12-30": 93.5,
-    "2026-12-31": 0.0
+    "2026-12-31": 89.25
   },
   "table": [
     {
@@ -589,28 +589,28 @@
   ],
   "freeAgents": [
     {
-      "name": "Anfernee Simons",
-      "team": "PHI",
-      "pos": "SG",
-      "total": 75.75,
-      "avg": 18.94,
-      "owned": 10.5
-    },
-    {
-      "name": "Ronald Holland II",
-      "team": "DET",
-      "pos": "SF",
-      "total": 72.75,
-      "avg": 24.25,
-      "owned": 1.0
+      "name": "Dennis Schroder",
+      "team": "CHA",
+      "pos": "PG",
+      "total": 102.5,
+      "avg": 25.62,
+      "owned": 8.3
     },
     {
       "name": "Julian Strawther",
       "team": "DEN",
       "pos": "SF",
-      "total": 71.75,
-      "avg": 23.92,
+      "total": 95.25,
+      "avg": 23.81,
       "owned": 2.7
+    },
+    {
+      "name": "Anfernee Simons",
+      "team": "PHI",
+      "pos": "SG",
+      "total": 75.75,
+      "avg": 18.94,
+      "owned": 10.4
     },
     {
       "name": "Adem Bona",
@@ -618,7 +618,7 @@
       "pos": "C",
       "total": 70.75,
       "avg": 17.69,
-      "owned": 0.6
+      "owned": 0.5
     },
     {
       "name": "Ryan Dunn",
@@ -626,7 +626,31 @@
       "pos": "SF",
       "total": 70.5,
       "avg": 23.5,
-      "owned": 1.7
+      "owned": 1.5
+    },
+    {
+      "name": "Luke Kornet",
+      "team": "SA",
+      "pos": "C",
+      "total": 66.25,
+      "avg": 16.56,
+      "owned": 0.7
+    },
+    {
+      "name": "Jordan Goodwin",
+      "team": "PHX",
+      "pos": "PG",
+      "total": 66.0,
+      "avg": 22.0,
+      "owned": 3.2
+    },
+    {
+      "name": "Egor Demin",
+      "team": "BKN",
+      "pos": "PG",
+      "total": 59.0,
+      "avg": 14.75,
+      "owned": 24.1
     },
     {
       "name": "Al Horford",
@@ -656,33 +680,9 @@
       "name": "Collin Sexton",
       "team": "LAL",
       "pos": "SG",
-      "total": 52.25,
-      "avg": 17.42,
-      "owned": 16.3
-    },
-    {
-      "name": "Luke Kornet",
-      "team": "SA",
-      "pos": "C",
-      "total": 50.25,
-      "avg": 16.75,
-      "owned": 0.7
-    },
-    {
-      "name": "Robert Williams III",
-      "team": "POR",
-      "pos": "C",
-      "total": 49.25,
-      "avg": 24.62,
-      "owned": 2.6
-    },
-    {
-      "name": "Tre Johnson",
-      "team": "WAS",
-      "pos": "SG",
-      "total": 48.0,
-      "avg": 16.0,
-      "owned": 1.1
+      "total": 53.5,
+      "avg": 13.38,
+      "owned": 16.2
     }
   ],
   "today": null,
@@ -12412,6 +12412,34 @@
           "qd": 0,
           "pts": 10
         }
+      },
+      {
+        "id": "espn-2026-12-31-julian-champagnie",
+        "date": "2026-12-31",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 4,
+          "fgmi": 4,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 3,
+          "tpmi": 4,
+          "oreb": 0,
+          "reb": 2,
+          "ast": 2,
+          "stl": 0,
+          "blk": 0,
+          "to": 1,
+          "ej": 0,
+          "ff": 0,
+          "pf": 2,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 11
+        }
       }
     ],
     "cooper-flagg": [
@@ -15864,6 +15892,34 @@
           "qd": 0,
           "pts": 11
         }
+      },
+      {
+        "id": "espn-2026-12-31-davion-mitchell",
+        "date": "2026-12-31",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 0,
+          "fgmi": 1,
+          "ftm": 1,
+          "ftmi": 1,
+          "tpm": 0,
+          "tpmi": 1,
+          "oreb": 0,
+          "reb": 1,
+          "ast": 1,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 1
+        }
       }
     ],
     "gradey-dick": [
@@ -18171,6 +18227,34 @@
           "td": 0,
           "qd": 0,
           "pts": 17
+        }
+      },
+      {
+        "id": "espn-2026-12-31-peyton-watson",
+        "date": "2026-12-31",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 3,
+          "fgmi": 4,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 1,
+          "tpmi": 2,
+          "oreb": 0,
+          "reb": 4,
+          "ast": 1,
+          "stl": 1,
+          "blk": 2,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 3,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 7
         }
       }
     ],
@@ -20566,6 +20650,34 @@
           "qd": 0,
           "pts": 13
         }
+      },
+      {
+        "id": "espn-2026-12-31-aday-mara",
+        "date": "2026-12-31",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 1,
+          "fgmi": 4,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 0,
+          "oreb": 1,
+          "reb": 3,
+          "ast": 0,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 2
+        }
       }
     ],
     "al-horford": [
@@ -21297,6 +21409,34 @@
           "td": 0,
           "qd": 0,
           "pts": 16
+        }
+      },
+      {
+        "id": "espn-2026-12-31-jared-mccain",
+        "date": "2026-12-31",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 2,
+          "fgmi": 2,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 2,
+          "tpmi": 1,
+          "oreb": 0,
+          "reb": 2,
+          "ast": 1,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 6
         }
       }
     ],
@@ -22580,6 +22720,34 @@
           "qd": 0,
           "pts": 10
         }
+      },
+      {
+        "id": "espn-2026-12-31-andrew-nembhard",
+        "date": "2026-12-31",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 2,
+          "fgmi": 6,
+          "ftm": 2,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 3,
+          "oreb": 0,
+          "reb": 4,
+          "ast": 5,
+          "stl": 1,
+          "blk": 0,
+          "to": 2,
+          "ej": 0,
+          "ff": 0,
+          "pf": 5,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 6
+        }
       }
     ],
     "anfernee-simons": [
@@ -22947,6 +23115,34 @@
           "td": 0,
           "qd": 0,
           "pts": 17
+        }
+      },
+      {
+        "id": "espn-2026-12-31-rudy-gobert",
+        "date": "2026-12-31",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 9,
+          "fgmi": 4,
+          "ftm": 2,
+          "ftmi": 4,
+          "tpm": 0,
+          "tpmi": 1,
+          "oreb": 6,
+          "reb": 16,
+          "ast": 4,
+          "stl": 0,
+          "blk": 4,
+          "to": 1,
+          "ej": 0,
+          "ff": 1,
+          "pf": 2,
+          "tf": 0,
+          "dd": 1,
+          "td": 0,
+          "qd": 0,
+          "pts": 20
         }
       }
     ]

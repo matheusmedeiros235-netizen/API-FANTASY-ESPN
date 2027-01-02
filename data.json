@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:31:22.742577+00:00",
+  "updatedAt": "2027-01-02T01:47:18.024788+00:00",
   "players": [
     {
       "id": "ace-bailey",
@@ -408,7 +408,7 @@
     "2026-12-29": 224.25,
     "2026-12-30": 93.5,
     "2026-12-31": 147.0,
-    "2027-01-01": 0.0
+    "2027-01-01": 60.0
   },
   "table": [
     {
@@ -595,7 +595,7 @@
       "pos": "PG",
       "total": 102.5,
       "avg": 25.62,
-      "owned": 7.7
+      "owned": 7.2
     },
     {
       "name": "Jordan Goodwin",
@@ -603,7 +603,7 @@
       "pos": "PG",
       "total": 97.75,
       "avg": 24.44,
-      "owned": 2.9
+      "owned": 2.7
     },
     {
       "name": "Julian Strawther",
@@ -614,28 +614,52 @@
       "owned": 2.6
     },
     {
+      "name": "Ronald Holland II",
+      "team": "DET",
+      "pos": "SF",
+      "total": 93.25,
+      "avg": 23.31,
+      "owned": 1.2
+    },
+    {
+      "name": "Marvin Bagley III",
+      "team": "DEN",
+      "pos": "PF",
+      "total": 87.75,
+      "avg": 21.94,
+      "owned": 0.7
+    },
+    {
       "name": "Ryan Dunn",
       "team": "PHX",
       "pos": "SF",
       "total": 85.75,
       "avg": 21.44,
-      "owned": 1.2
+      "owned": 1.0
     },
     {
       "name": "Anfernee Simons",
       "team": "PHI",
       "pos": "SG",
-      "total": 79.5,
-      "avg": 19.88,
-      "owned": 10.5
+      "total": 84.0,
+      "avg": 16.8,
+      "owned": 10.7
     },
     {
-      "name": "Kasparas Jakucionis",
-      "team": "MIL",
-      "pos": "PG",
-      "total": 77.25,
-      "avg": 25.75,
-      "owned": 1.6
+      "name": "Matisse Thybulle",
+      "team": "LAL",
+      "pos": "SF",
+      "total": 82.25,
+      "avg": 20.56,
+      "owned": 4.7
+    },
+    {
+      "name": "Danny Wolf",
+      "team": "BKN",
+      "pos": "PF",
+      "total": 81.0,
+      "avg": 20.25,
+      "owned": 4.9
     },
     {
       "name": "Christian Anderson",
@@ -643,47 +667,23 @@
       "pos": "PG",
       "total": 74.75,
       "avg": 18.69,
-      "owned": 0.6
+      "owned": 0.7
     },
     {
-      "name": "Jose Alvarado",
-      "team": "NY",
-      "pos": "PG",
-      "total": 62.75,
-      "avg": 15.69,
-      "owned": 1.0
-    },
-    {
-      "name": "Egor Demin",
-      "team": "BKN",
-      "pos": "PG",
-      "total": 59.0,
-      "avg": 14.75,
-      "owned": 23.9
-    },
-    {
-      "name": "Al Horford",
-      "team": "GS",
+      "name": "Adem Bona",
+      "team": "PHI",
       "pos": "C",
-      "total": 57.75,
-      "avg": 19.25,
-      "owned": 1.0
+      "total": 74.5,
+      "avg": 14.9,
+      "owned": 0.5
     },
     {
-      "name": "Jordan Walsh",
-      "team": "BOS",
-      "pos": "SF",
-      "total": 56.75,
-      "avg": 18.92,
-      "owned": 0.8
-    },
-    {
-      "name": "Collin Sexton",
-      "team": "LAL",
-      "pos": "SG",
-      "total": 55.5,
-      "avg": 13.88,
-      "owned": 16.1
+      "name": "Isaiah Stewart",
+      "team": "MEM",
+      "pos": "C",
+      "total": 72.75,
+      "avg": 24.25,
+      "owned": 3.4
     }
   ],
   "today": null,
@@ -10422,7 +10422,7 @@
     "2027-01-01": [
       {
         "id": "cooper-flagg",
-        "slot": 3,
+        "slot": 12,
         "elig": [
           2,
           3,
@@ -10458,7 +10458,7 @@
       },
       {
         "id": "ace-bailey",
-        "slot": 12,
+        "slot": 3,
         "elig": [
           2,
           3,
@@ -22068,6 +22068,34 @@
           "qd": 0,
           "pts": 3
         }
+      },
+      {
+        "id": "espn-2027-01-01-dean-wade",
+        "date": "2027-01-01",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 0,
+          "fgmi": 2,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 2,
+          "oreb": 0,
+          "reb": 1,
+          "ast": 0,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 0,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 0
+        }
       }
     ],
     "derrick-jones-jr": [
@@ -23287,6 +23315,36 @@
           "td": 0,
           "qd": 0,
           "pts": 20
+        }
+      }
+    ],
+    "dominick-barlow": [
+      {
+        "id": "espn-2027-01-01-dominick-barlow",
+        "date": "2027-01-01",
+        "opp": "",
+        "notStarted": false,
+        "stats": {
+          "fgm": 0,
+          "fgmi": 0,
+          "ftm": 0,
+          "ftmi": 0,
+          "tpm": 0,
+          "tpmi": 0,
+          "oreb": 0,
+          "reb": 0,
+          "ast": 0,
+          "stl": 0,
+          "blk": 0,
+          "to": 0,
+          "ej": 0,
+          "ff": 0,
+          "pf": 1,
+          "tf": 0,
+          "dd": 0,
+          "td": 0,
+          "qd": 0,
+          "pts": 0
         }
       }
     ]
